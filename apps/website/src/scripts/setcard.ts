@@ -1,8 +1,4 @@
-type CardLayout = "grid" | "feature" | "stack";
-
-function getLayout(value: string | null): CardLayout {
-  return value === "feature" || value === "stack" ? value : "grid";
-}
+import { decodeSetcardFragment, encodeSetcardFragment, getLayout, setcardImageKey } from "./setcard-links";
 
 export function mountSetcard(root: HTMLElement) {
   function element<T extends HTMLElement = HTMLElement>(selector: string): T {
@@ -44,6 +40,7 @@ export function mountSetcard(root: HTMLElement) {
         }] as const;
       }),
   );
+  const idsByKey = new Map(Array.from(catalog.keys(), (id) => [setcardImageKey(id), id]));
   const pageSize = 24;
   const numberFormat = new Intl.NumberFormat(document.documentElement.lang);
   let visible = pageSize;
@@ -98,12 +95,12 @@ export function mountSetcard(root: HTMLElement) {
 
   function selectionUrl(presentation: boolean) {
     const url = new URL(location.href);
-    const params = new URLSearchParams();
-    if (presentation) params.set("ansicht", "1");
-    if (layout.value !== "grid") params.set("layout", getLayout(layout.value));
-    if (title.value.trim()) params.set("titel", title.value.trim());
-    selection.forEach((id) => params.append("bild", id));
-    url.hash = params.toString();
+    url.hash = encodeSetcardFragment({
+      presentation,
+      layout: getLayout(layout.value),
+      title: title.value,
+      images: selection,
+    });
     return url;
   }
 
@@ -154,11 +151,11 @@ export function mountSetcard(root: HTMLElement) {
   }
 
   function loadLocation() {
-    const params = new URLSearchParams(location.hash.slice(1));
-    viewOnly = params.get("ansicht") === "1";
-    selection = [...new Set(params.getAll("bild"))].filter((id) => catalog.has(id));
-    title.value = (params.get("titel") ?? "").slice(0, title.maxLength);
-    layout.value = getLayout(params.get("layout"));
+    const state = decodeSetcardFragment(location.hash.slice(1), idsByKey);
+    viewOnly = state.presentation;
+    selection = state.images;
+    title.value = state.title;
+    layout.value = state.layout;
     root.dataset.mode = viewOnly ? "view" : "edit";
     edit.hidden = !viewOnly;
     if (!viewOnly) renderLibrary();

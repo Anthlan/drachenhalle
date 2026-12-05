@@ -196,8 +196,8 @@
   "Original von ${item.title} speichern": "Save the Original of ${item.title}",
   "Weitere Bereiche der Drachenhalle": "More Areas of Dragon Hall",
   "Detailansicht schließen": "Close Detail View",
-  "Nächstes Bild": "Next Image",
-  "Vorheriges Bild": "Previous Image",
+  "Nächstes Bild": "Next image",
+  "Vorheriges Bild": "Previous image",
   "Bilder aus der Drachenhalle": "Images from Dragon Hall",
   "Bilder und Geschichten der Drachenritter": "Images and Stories of the Dragon Knights",
   "Bilder": "Images",
@@ -2487,7 +2487,13 @@
   "Galerie öffnen →": "Open gallery →",
   "Bild groß ansehen": "View image full size",
   "Großansicht schließen": "Close full-size view",
-  "Vorheriges Bild": "Previous image",
-  "Nächstes Bild": "Next image",
-  "Original in der Galerie öffnen ↗": "Open original in the gallery ↗"
+  "Original in der Galerie öffnen ↗": "Open original in the gallery ↗",
+  "05.12.2026 · Direkt nach der Eroberung": "5 December 2026 · Immediately after conquest",
+  "Erfassungsgrenze beachten": "Coverage limit",
+  "Das Video endet bei Rang 668 mit 6.930 Punkten. Vollständige Kennzahlen sind ab 10.000 Punkten möglich. Darunter zeigt diese Seite ausschließlich den erfassten Ausschnitt; weitere Spieler fehlen. Die Standardansicht beginnt deshalb bei 10.000 Punkten. Der Regler bleibt von 1.000 bis 1.000.000 nutzbar.": "The video ends at rank 668 with 6,930 points. Complete figures are available from 10,000 points. Below that, this page shows only the recorded portion; more players are missing. The default view therefore starts at 10,000 points. The slider remains available from 1,000 to 1,000,000.",
+  "Videostand: direkt nach der Eroberung. Mitgliederzahlen: spätere Momentaufnahme von 13 Allianzen. Ein zweiter Punktestand nach der Sammelphase liegt für diesen Termin nicht vor.": "Video snapshot: immediately after conquest. Membership: a later snapshot of 13 alliances. There is no second score snapshot after the gathering phase for this date.",
+  "Mitgliederzahlen liegen für 13 Allianzen von S105 vor, aufgenommen am 05.12.2026 zwischen 17:33:15 und 17:33:58 Uhr laut Dateinamen. Die Ranglistenquote bezieht sich auf diesen späteren Mitgliederstand. Für andere Allianzen werden keine Mitgliederzahlen aus früheren Wochen übernommen. Die Quote misst keine tatsächliche Teilnahme.": "Membership figures cover 13 S105 alliances, captured on 5 December 2026 between 17:33:15 and 17:33:58 according to filenames. Leaderboard coverage uses this later membership count. No previous weeks’ membership figures are reused for other alliances. The ratio does not measure actual participation.",
+  "668 fortlaufend erfasste Ränge aus einem 132,78 Sekunden langen Video direkt nach der Eroberung. Rang 668 hat 6.930 Punkte; spätere Ränge sind nicht erfasst. Ab 10.000 Punkten ist der gezeigte Ranglistenausschnitt vollständig. Unterhalb dieser Grenze sind Zahlen nur Ausschnittswerte. Ein zeitgleicher Gesamtendstand oder Schlachtausgang ist daraus nicht ableitbar.": "668 consecutive ranks from a 132.78-second video immediately after conquest. Rank 668 has 6,930 points; later ranks are not recorded. The displayed leaderboard is complete from 10,000 points. Below that threshold, figures cover only the recorded portion. Neither a simultaneous overall final ranking nor the battle outcome can be established.",
+  "Die folgenden Beobachtungen beziehen sich auf die vollständig erfasste Basis ab 10.000 Punkten. Unterhalb von 10.000 Punkten zeigt der Regler nur den erfassten Ausschnitt. Der Filter ändert die interaktiven Kennzahlen, Quoten und die Spielerliste einschließlich CSV.": "The following observations use the fully recorded baseline of 10,000 points. Below 10,000, the slider shows only the recorded portion. The filter changes interactive statistics, ratios and the player list, including CSV.",
+  "Vergleicht die erfassten Systempunkte und Ranglisteneinträge der Allianzen.": "Compare the recorded system points and alliance leaderboard entries."
 }

@@ -3,6 +3,7 @@ import SiteHeader from "../../components/SiteHeader.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import SocialMeta from "../../components/SocialMeta.astro";
 import gallery from "../../data/gallery.generated.json";
+import { setcardTitleLimit } from "../../scripts/setcard-links";
 import "../../styles/global.css";
 
 const title = "Setcard erstellen · DIE Drachenhalle";
@@ -63,7 +64,7 @@ const sources = [
             <div class="maker-options" data-editor>
               <label>
                 Setcard-Titel
-                <input type="text" maxlength="100" placeholder="Meine Setcard" data-title />
+                <input type="text" maxlength={setcardTitleLimit} placeholder="Meine Setcard" data-title />
               </label>
               <label>
                 Layout

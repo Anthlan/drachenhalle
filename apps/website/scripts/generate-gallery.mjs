@@ -48,6 +48,7 @@ const knownPeople = [
   "Korpi92",
   "Krasaviza",
   "Lordmirko",
+  "MANU54510",
   "Markus78",
   "Nono33",
   "SheWolf",
@@ -478,6 +479,15 @@ const items = await mapWithConcurrency(sources, 3, async ({ absolutePath, catego
     webUrl: `/drachenhalle/generated/gallery/${webName}`,
   };
 });
+
+// Compact Setcard links identify images by the path hash suffix of their ID.
+const itemsByHash = new Map();
+for (const item of items) {
+  const hash = item.id.slice(-8);
+  const previous = itemsByHash.get(hash);
+  if (previous) throw new Error(`Doppelte Setcard-Bildkennung: ${previous.sourcePath} und ${item.sourcePath}`);
+  itemsByHash.set(hash, item);
+}
 
 items.sort((left, right) => {
   const leftDate = `${left.date ?? "0000-00-00"}T${left.time ?? "00:00"}`;

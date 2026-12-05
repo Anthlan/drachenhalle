@@ -4,6 +4,14 @@ Dieser Index ordnet jedes Chat- und Reaktionsbild genau einer der vier Stilgrupp
 
 ## S1 – Filmische Allianz-Fantasy
 
+- [2026_12_03_1737_BasisLevel29_MANU54510.png](Chatbilder/2026_12_03_1737_BasisLevel29_MANU54510.png)
+- [2026_12_03_1738_BasisLevel28_SheWolf.png](Chatbilder/2026_12_03_1738_BasisLevel28_SheWolf.png)
+- [2026_12_03_1738_BasisLevel26_Kaylani.png](Chatbilder/2026_12_03_1738_BasisLevel26_Kaylani.png)
+- [2026_12_03_1738_BasisLevel27_Hulkster666.png](Chatbilder/2026_12_03_1738_BasisLevel27_Hulkster666.png)
+- [2026_12_03_1738_BasisLevel28_Streetjudge.png](Chatbilder/2026_12_03_1738_BasisLevel28_Streetjudge.png)
+- [2026_12_03_1738_BasisLevel29_Somea.png](Chatbilder/2026_12_03_1738_BasisLevel29_Somea.png)
+- [2026_12_03_1738_GluehweinInDerDrachenritterbar_Somea.png](Chatbilder/2026_12_03_1738_GluehweinInDerDrachenritterbar_Somea.png)
+
 - [2026_11_15_2015_DrachenritterbarFrauenrunde_Kaylani_Somea_SheWolf_RuhrpottBlach_JuliaDE11.png](Chatbilder/2026_11_15_2015_DrachenritterbarFrauenrunde_Kaylani_Somea_SheWolf_RuhrpottBlach_JuliaDE11.png)
 - [2026_11_15_2020_DrachenritterbarStammplatzStreetjudge.png](Chatbilder/2026_11_15_2020_DrachenritterbarStammplatzStreetjudge.png)
 - [2026_11_15_2021_DrachenritterbarAmBahnsteig.png](Chatbilder/2026_11_15_2021_DrachenritterbarAmBahnsteig.png)
