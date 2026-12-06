@@ -1,0 +1,40 @@
+---
+import {comparisonSnapshots} from '../data/expedition-comparison';
+import {comparisonFloor,compareSnapshots} from '../scripts/expedition-comparison';
+const {snapshotId}=Astro.props;
+const right=comparisonSnapshots.find(s=>s.id===snapshotId)??comparisonSnapshots.at(-1)!;
+const left=comparisonSnapshots.filter(s=>s.date<right.date&&s.phase!=='after-gathering').at(-1)
+ ??comparisonSnapshots.find(s=>s.id!==right.id)!;
+const minimum=comparisonFloor(left,right),result=compareSnapshots(left,right,minimum);
+const homeA=result.left.servers.get(105)!,homeB=result.right.servers.get(105)!;
+const num=(n:number|null)=>n===null?'—':Math.round(n).toLocaleString('de-DE');
+---
+<details id="eventvergleich" class="exp-section event-comparison">
+ <summary><h2>Events vergleichen</h2><span class="exp-caption">Zwei Aufnahmen · gemeinsame Mindestpunkte · Server und Allianzen</span></summary>
+ <p>Vergleicht erfasste Systempunkte, keine Leistung. Die Spielergruppen und Mitgliederstände können sich zwischen den Terminen ändern.</p>
+ <div class="cmp-selectors">
+  <label>Aufnahme A<select id="compare-a">{comparisonSnapshots.map(s=><option value={s.id} selected={s.id===left.id}>{s.label} · {s.phaseLabel}</option>)}</select></label>
+  <button type="button" class="exp-export" id="compare-swap" aria-label="Aufnahmen tauschen">A ↔ B</button>
+  <label>Aufnahme B<select id="compare-b">{comparisonSnapshots.map(s=><option value={s.id} selected={s.id===right.id}>{s.label} · {s.phaseLabel}</option>)}</select></label>
+ </div>
+ <div class="exp-threshold-control"><label for="compare-min">Gemeinsame Mindestpunkte</label><div><input id="compare-min" type="range" min="1000" max="1000000" step="1000" value={minimum}/><input id="compare-min-number" aria-label="Gemeinsame Mindestpunkte eingeben" type="number" min="1000" max="1000000" step="1000" value={minimum}/></div><p class="exp-caption">Dieser Regler gilt für beide Vergleichsaufnahmen. Die einzelne Event-Auswertung darunter hat ihren eigenen Filter.</p></div>
+ <div class="cmp-snapshots" id="compare-snapshots">{[left,right].map((s,i)=><article class="cmp-card"><h3>{i===0?'A':'B'} · {s.label}</h3><p>{s.phaseLabel} · S105 / S{s.opponentServer}</p><p>{s.note}</p><small>{s.membership}</small></article>)}</div>
+ <aside class="exp-selection" id="compare-status" role="status" aria-live="polite"><p>Änderungen beziehen sich auf B minus A. Unvollständige Erfassungen erlauben keine verlässliche Differenz.</p></aside>
+ <h3>S105 im Vergleich</h3>
+ <div class="exp-table-scroll"><table><thead><tr><th>Kennzahl</th><th id="compare-heading-a">A · {left.label}</th><th id="compare-heading-b">B · {right.label}</th><th>Änderung B − A</th></tr></thead><tbody id="compare-home"><tr><th>Spieler</th><td>{num(homeA.count)}</td><td>{num(homeB.count)}</td><td>—</td></tr><tr><th>Systempunkte</th><td>{num(homeA.points)}</td><td>{num(homeB.points)}</td><td>—</td></tr><tr><th>Median / Spieler</th><td>{num(homeA.median)}</td><td>{num(homeB.median)}</td><td>—</td></tr></tbody></table></div>
+ <div id="compare-bars" class="cmp-bars"></div>
+ <details><summary>Alle Server beider Aufnahmen</summary><p class="exp-caption">Ein Server wird nur mit derselben Servernummer verglichen. Ein Wechsel des Gegners wird nicht als Punkteänderung desselben Servers behandelt.</p><div class="exp-table-scroll"><table><thead><tr><th>Server</th><th>A · Spieler</th><th>A · Punkte</th><th>B · Spieler</th><th>B · Punkte</th><th>Änderung B − A</th></tr></thead><tbody id="compare-servers"></tbody></table></div></details>
+ <h3>Allianzen zwischen Events vergleichen</h3>
+ <div class="exp-controls"><label>Serverauswahl<select id="compare-server"><option value="105">S105</option><option value="">Alle Server</option><option value="opponents">Gegnerserver</option></select></label><label>Kennzahl<select id="compare-metric"><option value="points">Systempunkte</option><option value="count">Spieler</option><option value="median">Median / Spieler</option><option value="coverage">Ranglistenquote</option></select></label><label class="exp-search">Allianz suchen<input id="compare-search" type="search" placeholder="Zum Beispiel DIE oder GGR" /></label></div>
+ <p class="exp-caption">Zuordnung über Servernummer und Allianzkürzel, nicht über Spielernamen. Ein geänderter Name kann beim selben Kürzel erscheinen; eine Umbenennung des Kürzels wird nicht automatisch zugeordnet. „Nicht erfasst“ bedeutet nicht null Punkte.</p>
+ <p class="exp-caption">Mitgliederquoten verwenden ausschließlich den jeweils vorliegenden Mitgliederstand. Veränderungen der Mitgliederzahl und zeitversetzte Aufnahmen beeinflussen die Quote. Quotenänderungen werden in Prozentpunkten angegeben.</p>
+ <p id="compare-alliance-count" class="exp-caption"></p>
+ <div class="exp-table-scroll"><table><thead><tr><th>Allianz</th><th>Server</th><th id="compare-alliance-a">A · {left.label}</th><th id="compare-alliance-b">B · {right.label}</th><th>Änderung B − A</th></tr></thead><tbody id="compare-alliances"></tbody></table></div>
+ <noscript><p>Für die Auswahl weiterer Termine und den Allianzvergleich bitte JavaScript aktivieren.</p></noscript>
+ <script id="expedition-comparison-data" type="application/json" set:html={JSON.stringify({snapshots:comparisonSnapshots,left:left.id,right:right.id}).replaceAll('<','\\u003c')}/>
+</details>
+<script>import '../scripts/expedition-comparison-ui';</script>
+<style is:global>
+ .event-comparison{min-width:0}.event-comparison>summary{cursor:pointer;color:var(--gold-pale)}.event-comparison>summary h2{display:inline;font-size:clamp(23px,3vw,32px)}.event-comparison>summary span{display:block;margin:10px 0 0 20px}.event-comparison>p{line-height:1.6;color:var(--muted)}.cmp-selectors{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:end;margin:24px 0}.cmp-selectors label{min-width:0}.cmp-selectors select{max-width:100%}.cmp-snapshots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cmp-card{padding:18px;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere;min-width:0}.cmp-card h3{margin:0 0 10px}.cmp-card p,.cmp-card small{font-size:13px;line-height:1.6;color:var(--muted)}.cmp-bars{display:grid;gap:14px;margin:20px 0 26px}.cmp-bars p{font-size:13px;line-height:1.6}.cmp-track{display:flex;height:16px;border-radius:4px;overflow:hidden;background:var(--navy)}.cmp-track span{min-width:0;background:var(--home)}.cmp-track span+span{background:var(--opponent)}.event-comparison td small{display:block;color:var(--muted);font-size:11px;line-height:1.5}.event-comparison th{white-space:normal}.event-comparison>h3{margin-top:30px}.event-comparison .exp-selection p{margin:5px 0;font-size:13px;line-height:1.6}.event-comparison label{min-width:0}.event-comparison .exp-controls>label{flex:1 1 160px}
+ @media(max-width:650px){.cmp-selectors{grid-template-columns:minmax(0,1fr)}.cmp-selectors button{justify-self:center}.cmp-snapshots{grid-template-columns:minmax(0,1fr)}.event-comparison .exp-threshold-control>div{flex-wrap:wrap}.event-comparison .exp-threshold-control input[type=number]{max-width:100%}}
+</style>
