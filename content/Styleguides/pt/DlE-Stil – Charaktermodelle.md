@@ -22,7 +22,7 @@ Esta orientação deriva dos modelos de referência existentes em `Galerie/Chara
 ## M2 – Mundos de personagens individuais (série mundial)
 
 - A M2 individualiza os modelos mais fortemente através dos seus próprios mundos. A configuração, a arquitetura, os adereços, a luz, os materiais e o simbolismo pessoal tornam-se tão vinculativos quanto a aparência da figura.
-- O formato básico pode ser: **3 ou quadrado**. Uma folha quadrada é particularmente adequada quando se documenta uma variante adicional de roupa ou equipamento à direita.
+- Os novos modelos M2 usam de preferência o **formato horizontal 16:9**, idealmente com 1920 × 1080 pixels ou mais. A largura adicional dá mais espaço à cena principal à esquerda e ao traje alternativo à direita, com módulos de referência legíveis ao centro. Os formatos 2:3 e quadrado continuam disponíveis quando o conteúdo os justificar.
 - A área do mundo cenográfico e os módulos de referência factuais permanecem claramente legíveis, mas formam um ambiente compartilhado em vez de dois painéis concebidos separadamente.
 - Os arquivos finais maiores e mais detalhados são expressamente bem-vindos. É decisivo uma referência facial confiável, uma visão de todo o corpo, um equipamento reprodutivo e um material e um detalhe de cor legíveis.
 - **Cada modelo M2 inclui uma roupa alternativa específica para o personagem.** A roupa principal mostra o papel central familiar; a alternativa revela deliberadamente outro lado documentado no perfil, como a vida cotidiana em vez de cerimônia, cuidado em vez do combate, artesanato em vez da liderança ou viagens em vez das vidas na corte.
@@ -190,7 +190,7 @@ Não substitua informações faltantes por tatuagens, crestas, armas ou jóias c
 
 Armazenar um novo modelo de personagem somente quando todas as perguntas possam ser respondidas com sim:
 
-1. O M1 utiliza um formato 2: 3, ou o M2 um formato 2:3 ou quadrado com módulos claramente ordenados?
+1. O M1 usa 2:3 e o M2 usa preferencialmente 16:9 ou outro formato justificado pelo conteúdo, com módulos claramente organizados em ambos os casos?
 2. A figura em pose de herói e as visões da mesma pessoa são idênticas?
 3. O rosto, a pele, os olhos, o cabelo, as cicatrizes, as tatuagens, os chifres e os ouvidos concordam em todos os campos?
 4. As roupas, armaduras, emblemas, jóias e armas são estruturalmente consistentes?
@@ -211,7 +211,7 @@ Armazenar um novo modelo de personagem somente quando todas as perguntas possam 
 
 ## Evitar
 
-- Formatos quadrados ou livres sem razão funcional; o M2 permite expressamente o formato quadrado para módulos mundiais ou de equipamento adicionais
+- proporções arbitrárias ou perda das proporções das figuras ao esticar ou cortar a imagem para o formato horizontal
 - uma cena de herói puro sem visões factuais
 - Mudanças de rostos, penteados, formas de corpo ou idades dentro de uma folha
 - Diferença de vestuário entre a postura do herói, as vistas e os detalhes

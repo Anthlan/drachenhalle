@@ -39,6 +39,7 @@ const knownPeople = [
   "ButterflySong",
   "DaVinci1986",
   "Drachenherz",
+  "Elicia",
   "Helltrain",
   "Hitmann",
   "Hulkster666",

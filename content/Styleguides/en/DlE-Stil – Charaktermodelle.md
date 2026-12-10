@@ -22,7 +22,7 @@ This guideline derives from the existing reference models in `Galerie/Charakterm
 ## M2 – Individual character worlds (world series)
 
 - M2 individualises models more strongly through their own worlds. Setting, architecture, props, light, materials and personal symbolism become as binding as the figure's appearance.
-- The basic format may be **2:3 or square**. A square sheet is particularly suitable when documenting an additional outfit or equipment variant on the right.
+- New M2 models preferably use **16:9 landscape**, ideally 1920 × 1080 pixels or larger. The additional width gives the main scene on the left and the alternative outfit on the right more room, with legible reference modules between them. The 2:3 and square formats are still available when the content calls for them.
 - Scenic world area and factual reference modules remain clearly readable but form one shared setting rather than two separately designed boards.
 - Larger, more detailed final files are expressly welcome. Reliable facial reference, full-body views, reproducible equipment and readable material and colour details are decisive.
 - **Every M2 model includes a character-specific alternative outfit.** The main outfit shows the familiar core role; the alternative deliberately reveals another side documented in the profile, such as everyday life rather than ceremony, care rather than combat, craftsmanship rather than leadership or travel rather than court life.
@@ -190,7 +190,7 @@ Do not replace missing information with random complex tattoos, crests, weapons 
 
 Store a new character model only when every question can be answered yes:
 
-1. Does M1 use 2:3, or M2 a justified 2:3 or square format with clearly ordered modules?
+1. Does M1 use 2:3 and M2 preferably use 16:9 or a format justified by the content, with clear module order in both cases?
 2. Is the figure in hero pose and views the same person with identical build?
 3. Do face, skin, eyes, hair, scars, tattoos, horns and ears agree in every field?
 4. Are clothing, armour, emblem, jewellery and weapons structurally consistent?
@@ -211,7 +211,7 @@ Store a new character model only when every question can be answered yes:
 
 ## Avoid
 
-- square or free formats without a functional reason; M2 expressly permits square format for additional world or outfit modules
+- arbitrary aspect ratios or loss of proportion caused by stretching or cropping figures when switching to landscape
 - a pure hero scene without factual views
 - changing faces, hairstyles, body shapes or ages within a sheet
 - differing clothing between hero pose, views and details

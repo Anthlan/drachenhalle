@@ -22,7 +22,7 @@ Diese Richtlinie wurde aus den vorhandenen Referenzmodellen in `Galerie/Charakte
 ## M2 – Individuelle Charakterwelten (Weltserie)
 
 - M2 individualisiert die Modelle stärker anhand ihrer eigenen Welt. Schauplatz, Architektur, Requisiten, Licht, Materialien und persönliche Symbolik werden ebenso verbindlich wie das Aussehen der Figur.
-- Das Grundformat darf **2:3 oder quadratisch** sein. Ein quadratischer Bogen ist besonders geeignet, wenn rechts eine zusätzliche Outfit- oder Ausrüstungsvariante dokumentiert wird.
+- Neue M2-Modelle entstehen bevorzugt im **16:9-Querformat**, möglichst mit 1920 × 1080 Pixeln oder größer. Die zusätzliche Breite gibt der Hauptszene links und dem Alternativoutfit rechts mehr Raum. Dazwischen stehen die gut lesbaren Referenzmodule. Bei begründetem Platzbedarf sind 2:3 und Quadrat weiterhin möglich.
 - Der szenische Weltbereich und die sachlichen Referenzmodule bleiben klar lesbar, bilden aber eine gemeinsame Umgebung statt zwei gestalterisch getrennte Tafeln.
 - Größere und detailreichere Enddateien sind ausdrücklich erwünscht. Entscheidend sind eine belastbare Gesichtsreferenz, Ganzkörperansichten, reproduzierbare Ausrüstung sowie lesbare Material- und Farbdetails.
 - **Jedes M2-Modell enthält ein charakterbezogenes Alternativoutfit.** Das Hauptoutfit zeigt die bekannte Kernrolle der Figur; das Alternativoutfit macht bewusst eine andere, im Profil belegte Seite sichtbar, etwa Alltag statt Repräsentation, Fürsorge statt Kampf, Handwerk statt Führung oder Reise statt Hofleben.
@@ -190,7 +190,7 @@ Fehlende Angaben werden nicht durch zufällige komplexe Tattoos, Wappen, Waffen 
 
 Ein neues Charaktermodell wird erst abgelegt, wenn alle Fragen mit Ja beantwortet sind:
 
-1. Verwendet M1 das Format 2:3 beziehungsweise M2 ein begründetes 2:3- oder Quadratformat mit klarer Modulordnung?
+1. Verwendet M1 das Format 2:3 und M2 bevorzugt 16:9 oder ein begründetes alternatives Format, jeweils mit klarer Modulordnung?
 2. Ist die Figur in Hero-Pose und Ansichten dieselbe Person mit identischem Körperbau?
 3. Stimmen Gesicht, Haut, Augen, Haare, Narben, Tattoos, Hörner und Ohren in allen Feldern überein?
 4. Sind Kleidung, Rüstung, Emblem, Schmuck und Waffen konstruktiv konsistent?
@@ -211,7 +211,7 @@ Ein neues Charaktermodell wird erst abgelegt, wenn alle Fragen mit Ja beantworte
 
 ## Vermeiden
 
-- quadratische oder freie Formate ohne funktionalen Grund; in M2 ist das Quadrat für zusätzliche Welt- oder Outfitmodule ausdrücklich zulässig
+- freie Seitenverhältnisse ohne funktionalen Grund oder Proportionen, die beim Wechsel ins Querformat durch Strecken oder Beschneiden der Figuren verloren gehen
 - eine reine Heldenszene ohne sachliche Ansichten
 - wechselnde Gesichter, Frisuren, Körperformen oder Altersstufen innerhalb eines Bogens
 - unterschiedliche Kleidung zwischen Hero-Pose, Ansichten und Details

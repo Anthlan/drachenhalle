@@ -22,7 +22,7 @@ Cette ligne directrice découle des modèles de référence existants dans les `
 ## M2 – Mondes de personnages individuels (série mondiale)
 
 - M2 individualise les modèles plus fortement à travers leurs propres mondes. Le réglage, l'architecture, les accessoires, la lumière, les matériaux et les personnels de la marque deviendrait aussi contraignant que l'apparence de la figure.
-- Le format de base peut être **2:3 ou carré**. Une feuille carrée est particulièrement appropriée pour documenter une variante supplémentaire de tenue ou d'équipement sur la droite.
+- Les nouveaux modèles M2 privilégient le **format paysage 16:9**, idéalement en 1920 × 1080 pixels ou davantage. Cette largeur donne plus de place à la scène principale à gauche et à la tenue alternative à droite, avec des modules de référence lisibles au centre. Les formats 2:3 et carré restent possibles si le contenu le justifie.
 - Les modules de référence de la zone mondiale et de la réalité scénique restent bien lisibles mais forment un ensemble partagé plutôt que deux tableaux conçus séparément.
 - Des fichiers finaux plus larges et plus détaillés sont expressément bienvenus. Une référence faciale fiable, des vues du corps complet, des équipements reproductibles et des détails de couleur lisibles sont décisifs.
 - **Chaque modèle M2 comprend une tenue alternative spécifique au caractère.** La tenue principale montre le rôle de base familier; l'alternative révèle délibérément un autre côté documenté dans le profil, comme la vie quotidienne plutôt que la cérémonie, le soin plutôt que le combat, l'artisanat plutôt que le leadership ou le voyage plutôt que la vie de cour.
@@ -190,7 +190,7 @@ Ne remplacez pas les informations manquantes par des tatouages, des crêtes, des
 
 Conservez un nouveau modèle de caractère seulement lorsque chaque question peut être répondue oui:
 
-1. Utilisation de M1 2:3, ou M2 a 2:3 ou format carré avec des modules clairement commandés?
+1. Le modèle M1 utilise-t-il le format 2:3 et le modèle M2 de préférence le 16:9 ou un format justifié par le contenu, avec des modules clairement organisés dans les deux cas ?
 2. La figure en héros pose et voit la même personne avec construction identique?
 3. Est-ce que le visage, la peau, les yeux, les cheveux, les cicatrices, les tatouages, les cornes et les oreilles sont d'accord dans tous les domaines?
 4. Les vêtements, les armures, les emblèmes, les bijoux et les armes sont-ils cohérents sur le plan structurel?
@@ -211,7 +211,7 @@ Conservez un nouveau modèle de caractère seulement lorsque chaque question peu
 
 ## Éviter
 
-- formats carrés ou gratuits sans raison fonctionnelle; M2 permet expressément le format carré pour des modules supplémentaires mondiaux ou de tenue
+- proportions d’image arbitraires ou déformation des personnages par étirement ou recadrage lors du passage au format paysage
 - une scène de héros pur sans vues factuelles
 - changement de visages, de coiffures, de formes ou d'âges dans une feuille
 - vêtements différents entre pose héros, vues et détails
