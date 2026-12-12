@@ -1,0 +1,6240 @@
+{
+  "players": [
+    {
+      "rank": 1,
+      "player": "SAILOR",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 14032736
+    },
+    {
+      "rank": 2,
+      "player": "Лекса",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 5612725
+    },
+    {
+      "rank": 3,
+      "player": "LikesWelcome",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 3644233
+    },
+    {
+      "rank": 4,
+      "player": "Bogner008",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 2881636
+    },
+    {
+      "rank": 5,
+      "player": "yablan",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 2641895
+    },
+    {
+      "rank": 6,
+      "player": "Сергей-1980",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 2636566
+    },
+    {
+      "rank": 7,
+      "player": "Papashuiis",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 2594734
+    },
+    {
+      "rank": 8,
+      "player": "Beehive2026",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 2571160
+    },
+    {
+      "rank": 9,
+      "player": "SmilePro",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 2435392
+    },
+    {
+      "rank": 10,
+      "player": "Kungfupanda",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 2402920
+    },
+    {
+      "rank": 11,
+      "player": "OnceAIIGone",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 2262898
+    },
+    {
+      "rank": 12,
+      "player": "STOKE",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 2097915
+    },
+    {
+      "rank": 13,
+      "player": "Chermen015",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 2021407
+    },
+    {
+      "rank": 14,
+      "player": "1 RSI",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 2013822
+    },
+    {
+      "rank": 15,
+      "player": "Сумрак",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 2011687
+    },
+    {
+      "rank": 16,
+      "player": "Злюша",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 2010662
+    },
+    {
+      "rank": 17,
+      "player": "Рядом",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1980784
+    },
+    {
+      "rank": 18,
+      "player": "IMHO",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1978550
+    },
+    {
+      "rank": 19,
+      "player": "ZLAYA•KISA",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1954454
+    },
+    {
+      "rank": 20,
+      "player": "Кмет",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1920404
+    },
+    {
+      "rank": 21,
+      "player": "Kat29",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1856806
+    },
+    {
+      "rank": 22,
+      "player": "Lera'07",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1835568
+    },
+    {
+      "rank": 23,
+      "player": "StPd",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 1806191
+    },
+    {
+      "rank": 24,
+      "player": "Дахусим",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1805586
+    },
+    {
+      "rank": 25,
+      "player": "Прокуратура",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 1796181
+    },
+    {
+      "rank": 26,
+      "player": "Kyamusya",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1791590
+    },
+    {
+      "rank": 27,
+      "player": "z080",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1779640
+    },
+    {
+      "rank": 28,
+      "player": "드라군",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 1752748
+    },
+    {
+      "rank": 29,
+      "player": "Сосандрамастер",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1750510
+    },
+    {
+      "rank": 30,
+      "player": "УХЦветочик",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 1748212
+    },
+    {
+      "rank": 31,
+      "player": "Крэк18",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 1741380
+    },
+    {
+      "rank": 32,
+      "player": "Дмитрий3223",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 1736290
+    },
+    {
+      "rank": 33,
+      "player": "KMC1972",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 1734758
+    },
+    {
+      "rank": 34,
+      "player": "Gboy",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 1732604
+    },
+    {
+      "rank": 35,
+      "player": "MomSIaveMaster",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1708130
+    },
+    {
+      "rank": 36,
+      "player": "Ались",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1707601
+    },
+    {
+      "rank": 37,
+      "player": "SRV1989",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1703118
+    },
+    {
+      "rank": 38,
+      "player": "Magomed005",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 1700239
+    },
+    {
+      "rank": 39,
+      "player": "Aura565",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1694310
+    },
+    {
+      "rank": 40,
+      "player": "Yura161",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1682799
+    },
+    {
+      "rank": 41,
+      "player": "tired84",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1673200
+    },
+    {
+      "rank": 42,
+      "player": "SergioGonsaIes",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 1668726
+    },
+    {
+      "rank": 43,
+      "player": "Mister-mult",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 1668410
+    },
+    {
+      "rank": 44,
+      "player": "-MrNobody-",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1663732
+    },
+    {
+      "rank": 45,
+      "player": "ВОЕНКОМАТ",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1662641
+    },
+    {
+      "rank": 46,
+      "player": "bobble",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 1658494
+    },
+    {
+      "rank": 47,
+      "player": "Орион-91",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 1656100
+    },
+    {
+      "rank": 48,
+      "player": "°•~Эхо~•°",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 1649990
+    },
+    {
+      "rank": 49,
+      "player": "МОСЬный",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1649430
+    },
+    {
+      "rank": 50,
+      "player": "AromaticKoaIa69",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1648708
+    },
+    {
+      "rank": 51,
+      "player": "Crimson-King",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 1642334
+    },
+    {
+      "rank": 52,
+      "player": "mamboitaliano",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1642240
+    },
+    {
+      "rank": 53,
+      "player": "ϛ★icewolfヤ›",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 1640035
+    },
+    {
+      "rank": 54,
+      "player": "ДжонниКаупервуд",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 1633293
+    },
+    {
+      "rank": 55,
+      "player": "XWZ",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1633253
+    },
+    {
+      "rank": 56,
+      "player": "Architecturel",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 1630190
+    },
+    {
+      "rank": 57,
+      "player": "Ггоша",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1623415
+    },
+    {
+      "rank": 58,
+      "player": "Zzena",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 1621859
+    },
+    {
+      "rank": 59,
+      "player": "OrioN4ik",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1621280
+    },
+    {
+      "rank": 60,
+      "player": "Челентане",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1619054
+    },
+    {
+      "rank": 61,
+      "player": "Абракадабрикос",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 1612748
+    },
+    {
+      "rank": 62,
+      "player": "PasoCity",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1609060
+    },
+    {
+      "rank": 63,
+      "player": "LoWWone",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1608100
+    },
+    {
+      "rank": 64,
+      "player": "akyn",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 1607070
+    },
+    {
+      "rank": 65,
+      "player": "madeinUSSR",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1605830
+    },
+    {
+      "rank": 66,
+      "player": "Zarev04",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 1597046
+    },
+    {
+      "rank": 67,
+      "player": "СуткиБезСна",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 1596354
+    },
+    {
+      "rank": 68,
+      "player": "пОХерисТ",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1595352
+    },
+    {
+      "rank": 69,
+      "player": "LouLouLime",
+      "tag": "BOD",
+      "alliance": "BubbleOrDie",
+      "server": 105,
+      "points": 1594733
+    },
+    {
+      "rank": 70,
+      "player": "Бездельник82",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 1593348
+    },
+    {
+      "rank": 71,
+      "player": "Veron00743",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 1593282
+    },
+    {
+      "rank": 72,
+      "player": "ITiger",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 1587078
+    },
+    {
+      "rank": 73,
+      "player": "♧КозниЛоки♧",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1587076
+    },
+    {
+      "rank": 74,
+      "player": "R-O-B-E-N",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1583395
+    },
+    {
+      "rank": 75,
+      "player": "Kakashi-Sun",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1577415
+    },
+    {
+      "rank": 76,
+      "player": "Kaufman",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1576860
+    },
+    {
+      "rank": 77,
+      "player": "MJ2345",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1575557
+    },
+    {
+      "rank": 78,
+      "player": "Кущя",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 1574720
+    },
+    {
+      "rank": 79,
+      "player": "тигрусик",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 1569327
+    },
+    {
+      "rank": 80,
+      "player": "MakarUFA",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1562300
+    },
+    {
+      "rank": 81,
+      "player": "ALEX2905",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1562028
+    },
+    {
+      "rank": 82,
+      "player": "Димулёк",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1558590
+    },
+    {
+      "rank": 83,
+      "player": "MoLchUn",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1558400
+    },
+    {
+      "rank": 84,
+      "player": "Vantala",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1552960
+    },
+    {
+      "rank": 85,
+      "player": "Juliasaaaa",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 1552282
+    },
+    {
+      "rank": 86,
+      "player": "ТихиеЗори",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1548940
+    },
+    {
+      "rank": 87,
+      "player": "Barbiebarbie",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 1548091
+    },
+    {
+      "rank": 88,
+      "player": "MOIekuIa",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1546765
+    },
+    {
+      "rank": 89,
+      "player": "СвятойПихалыч",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1546738
+    },
+    {
+      "rank": 90,
+      "player": "НЕКРАСИВОАХАХА",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1546345
+    },
+    {
+      "rank": 91,
+      "player": "Vita-vi",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 1546120
+    },
+    {
+      "rank": 92,
+      "player": "Вержилиу1977",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 1544667
+    },
+    {
+      "rank": 93,
+      "player": "МаринаКС",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 1543180
+    },
+    {
+      "rank": 94,
+      "player": "Ween",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1542780
+    },
+    {
+      "rank": 95,
+      "player": "Monte-cristo",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 1541425
+    },
+    {
+      "rank": 96,
+      "player": "BabaAnna",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 1538360
+    },
+    {
+      "rank": 97,
+      "player": "Laen1729",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1535492
+    },
+    {
+      "rank": 98,
+      "player": "Niki555",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1533330
+    },
+    {
+      "rank": 99,
+      "player": "NiK13",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 1532629
+    },
+    {
+      "rank": 100,
+      "player": "FixxxeR",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 1532370
+    },
+    {
+      "rank": 101,
+      "player": "köka",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1531873
+    },
+    {
+      "rank": 102,
+      "player": "Rook81",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1530850
+    },
+    {
+      "rank": 103,
+      "player": "ъыь",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 1528769
+    },
+    {
+      "rank": 104,
+      "player": "Grandmaster2905",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1528635
+    },
+    {
+      "rank": 105,
+      "player": "WhiteLynx",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 1527077
+    },
+    {
+      "rank": 106,
+      "player": "phta",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 1527010
+    },
+    {
+      "rank": 107,
+      "player": "SlavaSur",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1526630
+    },
+    {
+      "rank": 108,
+      "player": "JJLayne",
+      "tag": "1LY",
+      "alliance": "OnlyZRouteFans",
+      "server": 105,
+      "points": 1522574
+    },
+    {
+      "rank": 109,
+      "player": "Ромуська",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 1521464
+    },
+    {
+      "rank": 110,
+      "player": "Колясик🤗",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1520671
+    },
+    {
+      "rank": 111,
+      "player": "Sanya-95",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 1515990
+    },
+    {
+      "rank": 112,
+      "player": "лупараС",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1515300
+    },
+    {
+      "rank": 113,
+      "player": "Макс13131313",
+      "tag": "WEB",
+      "alliance": "RussianWEB",
+      "server": 106,
+      "points": 1514850
+    },
+    {
+      "rank": 114,
+      "player": "Попрыгунчик",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 1507763
+    },
+    {
+      "rank": 115,
+      "player": "Настя777",
+      "tag": "Ccc",
+      "alliance": "СиськиСидниСуини",
+      "server": 106,
+      "points": 1507198
+    },
+    {
+      "rank": 116,
+      "player": "ЭмМ",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 1505733
+    },
+    {
+      "rank": 117,
+      "player": "EVGEN38",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 1503955
+    },
+    {
+      "rank": 118,
+      "player": "ОргазмГуманоидов",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1503864
+    },
+    {
+      "rank": 119,
+      "player": "Glow22",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 1503445
+    },
+    {
+      "rank": 120,
+      "player": "Спарм",
+      "tag": "Ccc",
+      "alliance": "СиськиСидниСуини",
+      "server": 106,
+      "points": 1502735
+    },
+    {
+      "rank": 121,
+      "player": "Денис13Регион",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1495786
+    },
+    {
+      "rank": 122,
+      "player": "КРАСНbljych",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 1468594
+    },
+    {
+      "rank": 123,
+      "player": "DizorderTrix",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 1462390
+    },
+    {
+      "rank": 124,
+      "player": "TITT",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1458003
+    },
+    {
+      "rank": 125,
+      "player": "Idill",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 1424419
+    },
+    {
+      "rank": 126,
+      "player": "«Ана»",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 1421920
+    },
+    {
+      "rank": 127,
+      "player": "☞MrDarvin☜",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1374468
+    },
+    {
+      "rank": 128,
+      "player": "Nicetry",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1362324
+    },
+    {
+      "rank": 129,
+      "player": "Homeboy88",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 1362276
+    },
+    {
+      "rank": 130,
+      "player": "Luchita",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 1351931
+    },
+    {
+      "rank": 131,
+      "player": "Ниган☠",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1342912
+    },
+    {
+      "rank": 132,
+      "player": "T0123",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 1334795
+    },
+    {
+      "rank": 133,
+      "player": "NatsuDr",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1326885
+    },
+    {
+      "rank": 134,
+      "player": "Anastasia6666",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1315490
+    },
+    {
+      "rank": 135,
+      "player": "Торвин",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 1296990
+    },
+    {
+      "rank": 136,
+      "player": "vsnsO",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1255082
+    },
+    {
+      "rank": 137,
+      "player": "Мухомор",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1254198
+    },
+    {
+      "rank": 138,
+      "player": "EnTeR",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1227406
+    },
+    {
+      "rank": 139,
+      "player": "Tataka2909",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1222160
+    },
+    {
+      "rank": 140,
+      "player": "비비s",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 1214228
+    },
+    {
+      "rank": 141,
+      "player": "Morta🥵",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1186380
+    },
+    {
+      "rank": 142,
+      "player": "—KLF—",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 1185987
+    },
+    {
+      "rank": 143,
+      "player": "SeriousIySerg",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1173846
+    },
+    {
+      "rank": 144,
+      "player": "HMM",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 1167175
+    },
+    {
+      "rank": 145,
+      "player": "Alex202001",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 1160390
+    },
+    {
+      "rank": 146,
+      "player": "Angeeeeelya",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 1157030
+    },
+    {
+      "rank": 147,
+      "player": "Marley911",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 1151290
+    },
+    {
+      "rank": 148,
+      "player": "뭘쿠나바",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 1135310
+    },
+    {
+      "rank": 149,
+      "player": "Olyaparis",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 1128244
+    },
+    {
+      "rank": 150,
+      "player": "Morfey78",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1117650
+    },
+    {
+      "rank": 151,
+      "player": "⚜ZLO⚜",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1100390
+    },
+    {
+      "rank": 152,
+      "player": "I-one",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1097170
+    },
+    {
+      "rank": 153,
+      "player": "Иуи",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 1090140
+    },
+    {
+      "rank": 154,
+      "player": "NoName03",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 1058491
+    },
+    {
+      "rank": 155,
+      "player": "🖕BUGSBUNNY🖕",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 1056146
+    },
+    {
+      "rank": 156,
+      "player": "Матроскин",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 1037304
+    },
+    {
+      "rank": 157,
+      "player": "Apseed",
+      "tag": "BOD",
+      "alliance": "BubbleOrDie",
+      "server": 105,
+      "points": 1036380
+    },
+    {
+      "rank": 158,
+      "player": "Ilya999154",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 1020359
+    },
+    {
+      "rank": 159,
+      "player": "Valeriya1575567",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 1019038
+    },
+    {
+      "rank": 160,
+      "player": "Аппа",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 1004410
+    },
+    {
+      "rank": 161,
+      "player": "BravoCompany",
+      "tag": "BOD",
+      "alliance": "BubbleOrDie",
+      "server": 105,
+      "points": 1000719
+    },
+    {
+      "rank": 162,
+      "player": "TAReN",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 990960
+    },
+    {
+      "rank": 163,
+      "player": "KomarDNR",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 986020
+    },
+    {
+      "rank": 164,
+      "player": "Witch⚜대망령",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 982964
+    },
+    {
+      "rank": 165,
+      "player": "Скорик163",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 971122
+    },
+    {
+      "rank": 166,
+      "player": "r pich003",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 970838
+    },
+    {
+      "rank": 167,
+      "player": "Andreyhooligan",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 966592
+    },
+    {
+      "rank": 168,
+      "player": "Жирафик",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 956210
+    },
+    {
+      "rank": 169,
+      "player": "Pepega1337",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 932065
+    },
+    {
+      "rank": 170,
+      "player": "DiAnOchKa",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 926887
+    },
+    {
+      "rank": 171,
+      "player": "К0ти4ка",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 921210
+    },
+    {
+      "rank": 172,
+      "player": "хатаскраю",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 919396
+    },
+    {
+      "rank": 173,
+      "player": "ЛяFonЛисапэд",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 917790
+    },
+    {
+      "rank": 174,
+      "player": "ЛеваяСиська",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 887038
+    },
+    {
+      "rank": 175,
+      "player": "timoha28",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 885596
+    },
+    {
+      "rank": 176,
+      "player": "ЖекаЛНР",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 884106
+    },
+    {
+      "rank": 177,
+      "player": "PureBryant",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 883081
+    },
+    {
+      "rank": 178,
+      "player": "Evgenrt",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 863570
+    },
+    {
+      "rank": 179,
+      "player": "AnastasiaK♡",
+      "tag": "Z1Z",
+      "alliance": "Муравейник",
+      "server": 106,
+      "points": 862260
+    },
+    {
+      "rank": 180,
+      "player": "ХвекторХ",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 859577
+    },
+    {
+      "rank": 181,
+      "player": "egorchik88",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 859359
+    },
+    {
+      "rank": 182,
+      "player": "Larinaa",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 855547
+    },
+    {
+      "rank": 183,
+      "player": "roxyzombie",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 853558
+    },
+    {
+      "rank": 184,
+      "player": "ReMaster",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 852651
+    },
+    {
+      "rank": 185,
+      "player": "SHANKS-2ND",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 850616
+    },
+    {
+      "rank": 186,
+      "player": "LoveHippo",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 850140
+    },
+    {
+      "rank": 187,
+      "player": "Эгида",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 848507
+    },
+    {
+      "rank": 188,
+      "player": "▰デWarLord━━━━",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 825040
+    },
+    {
+      "rank": 189,
+      "player": "Dlctator",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 818080
+    },
+    {
+      "rank": 190,
+      "player": "RomashkaA",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 801664
+    },
+    {
+      "rank": 191,
+      "player": "нерах",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 801598
+    },
+    {
+      "rank": 192,
+      "player": "Серж",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 791700
+    },
+    {
+      "rank": 193,
+      "player": "samuraki",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 788167
+    },
+    {
+      "rank": 194,
+      "player": "KORAL",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 786360
+    },
+    {
+      "rank": 195,
+      "player": "RRRom",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 782470
+    },
+    {
+      "rank": 196,
+      "player": "OrBiTr",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 778860
+    },
+    {
+      "rank": 197,
+      "player": "Irex51",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 775519
+    },
+    {
+      "rank": 198,
+      "player": "Kami105Dag",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 772214
+    },
+    {
+      "rank": 199,
+      "player": "Somea",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 769696
+    },
+    {
+      "rank": 200,
+      "player": "Zendin",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 765042
+    },
+    {
+      "rank": 201,
+      "player": "Anubis68",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 764220
+    },
+    {
+      "rank": 202,
+      "player": "GeneralPrime",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 758230
+    },
+    {
+      "rank": 203,
+      "player": "skols",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 757810
+    },
+    {
+      "rank": 204,
+      "player": "Никеланджело",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 755436
+    },
+    {
+      "rank": 205,
+      "player": "LLIтурман",
+      "tag": "Ru25",
+      "alliance": "Russia25",
+      "server": 106,
+      "points": 753540
+    },
+    {
+      "rank": 206,
+      "player": "StKoba",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 748860
+    },
+    {
+      "rank": 207,
+      "player": "Маргошенька",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 745818
+    },
+    {
+      "rank": 208,
+      "player": "TeM",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 744146
+    },
+    {
+      "rank": 209,
+      "player": "ⓉⒺⓏⒶ",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 735970
+    },
+    {
+      "rank": 210,
+      "player": "itsux",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 732060
+    },
+    {
+      "rank": 211,
+      "player": "лови",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 730707
+    },
+    {
+      "rank": 212,
+      "player": "iFIow",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 729824
+    },
+    {
+      "rank": 213,
+      "player": "Joker789",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 723250
+    },
+    {
+      "rank": 214,
+      "player": "СПЕЦ1С",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 720390
+    },
+    {
+      "rank": 215,
+      "player": "Calltty",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 716210
+    },
+    {
+      "rank": 216,
+      "player": "│SanЁk│",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 712104
+    },
+    {
+      "rank": 217,
+      "player": "Валерия~",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 710810
+    },
+    {
+      "rank": 218,
+      "player": "NaraBKKณเดชเอง",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 710334
+    },
+    {
+      "rank": 219,
+      "player": "Gurtheru",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 700814
+    },
+    {
+      "rank": 220,
+      "player": "Михаил1988",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 698986
+    },
+    {
+      "rank": 221,
+      "player": "filosof38",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 697220
+    },
+    {
+      "rank": 222,
+      "player": "Makosha",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 696286
+    },
+    {
+      "rank": 223,
+      "player": "Молька",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 695413
+    },
+    {
+      "rank": 224,
+      "player": "СвятойГоблин",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 693880
+    },
+    {
+      "rank": 225,
+      "player": "vaispiria",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 689640
+    },
+    {
+      "rank": 226,
+      "player": "♡~SVETIK~♡",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 687961
+    },
+    {
+      "rank": 227,
+      "player": "EidelonGodOfDead",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 681658
+    },
+    {
+      "rank": 228,
+      "player": "Landgraf",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 681636
+    },
+    {
+      "rank": 229,
+      "player": "KerWq",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 680418
+    },
+    {
+      "rank": 230,
+      "player": "Hellada",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 679492
+    },
+    {
+      "rank": 231,
+      "player": "ПочтиДед",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 670304
+    },
+    {
+      "rank": 232,
+      "player": "Паки",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 665590
+    },
+    {
+      "rank": 233,
+      "player": "RecVik",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 664630
+    },
+    {
+      "rank": 234,
+      "player": "Манахон",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 662140
+    },
+    {
+      "rank": 235,
+      "player": "альб6",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 659162
+    },
+    {
+      "rank": 236,
+      "player": "Irlandec004",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 653910
+    },
+    {
+      "rank": 237,
+      "player": "MoonFIower",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 651288
+    },
+    {
+      "rank": 238,
+      "player": "-L-A-S-",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 646600
+    },
+    {
+      "rank": 239,
+      "player": "ПСИХиК",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 645568
+    },
+    {
+      "rank": 240,
+      "player": "Vivi555",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 643464
+    },
+    {
+      "rank": 241,
+      "player": "MallBZ",
+      "tag": "BOD",
+      "alliance": "BubbleOrDie",
+      "server": 105,
+      "points": 641742
+    },
+    {
+      "rank": 242,
+      "player": "ВедзмиN",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 639940
+    },
+    {
+      "rank": 243,
+      "player": "Шимотекито",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 639700
+    },
+    {
+      "rank": 244,
+      "player": "Aristarch",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 635214
+    },
+    {
+      "rank": 245,
+      "player": "Евген91ий",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 630574
+    },
+    {
+      "rank": 246,
+      "player": "Kabanl",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 629824
+    },
+    {
+      "rank": 247,
+      "player": "ИНТЕРНЕТ•ЖЕНА",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 626128
+    },
+    {
+      "rank": 248,
+      "player": "ComradZobI",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 626102
+    },
+    {
+      "rank": 249,
+      "player": "Мартимус",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 621360
+    },
+    {
+      "rank": 250,
+      "player": "-Sk-",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 621077
+    },
+    {
+      "rank": 251,
+      "player": "Meri-En",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 617820
+    },
+    {
+      "rank": 252,
+      "player": "ЕнОтиК",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 613000
+    },
+    {
+      "rank": 253,
+      "player": "⚔Butcher⚔",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 612806
+    },
+    {
+      "rank": 254,
+      "player": "DIMMA",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 612526
+    },
+    {
+      "rank": 255,
+      "player": "Fiksik54",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 610803
+    },
+    {
+      "rank": 256,
+      "player": "€Андрейка€",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 609694
+    },
+    {
+      "rank": 257,
+      "player": "СуровыйЁж",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 607970
+    },
+    {
+      "rank": 258,
+      "player": "Tushkan",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 607810
+    },
+    {
+      "rank": 259,
+      "player": "ChernAnton",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 605990
+    },
+    {
+      "rank": 260,
+      "player": "ZORG7733",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 605470
+    },
+    {
+      "rank": 261,
+      "player": "DN4K",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 602590
+    },
+    {
+      "rank": 262,
+      "player": "JkTae",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 601681
+    },
+    {
+      "rank": 263,
+      "player": "🦋Vernelia🦋",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 601320
+    },
+    {
+      "rank": 264,
+      "player": "口尺乇Y",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 599544
+    },
+    {
+      "rank": 265,
+      "player": "Славянорус",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 593435
+    },
+    {
+      "rank": 266,
+      "player": "Скидер",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 591355
+    },
+    {
+      "rank": 267,
+      "player": "VICTORIYA",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 585754
+    },
+    {
+      "rank": 268,
+      "player": "Сварог2026",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 584762
+    },
+    {
+      "rank": 269,
+      "player": "Nordlys",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 582848
+    },
+    {
+      "rank": 270,
+      "player": "RUSskiu",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 579252
+    },
+    {
+      "rank": 271,
+      "player": "마루몬",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 577626
+    },
+    {
+      "rank": 272,
+      "player": "Кунгуров",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 575290
+    },
+    {
+      "rank": 273,
+      "player": "✝Cardinal✝",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 574752
+    },
+    {
+      "rank": 274,
+      "player": "mizhgan",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 573564
+    },
+    {
+      "rank": 275,
+      "player": "ModZheK",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 572180
+    },
+    {
+      "rank": 276,
+      "player": "4y4i",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 571447
+    },
+    {
+      "rank": 277,
+      "player": "Wezen38",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 568730
+    },
+    {
+      "rank": 278,
+      "player": "Nin020",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 568590
+    },
+    {
+      "rank": 279,
+      "player": "AleksandrZ",
+      "tag": "TTNS",
+      "alliance": "ТИТАНЫзаMIR",
+      "server": 106,
+      "points": 568070
+    },
+    {
+      "rank": 280,
+      "player": "Серж142",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 566754
+    },
+    {
+      "rank": 281,
+      "player": "Зарядка",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 566636
+    },
+    {
+      "rank": 282,
+      "player": "Alwind",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 564880
+    },
+    {
+      "rank": 283,
+      "player": "evrenks",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 562588
+    },
+    {
+      "rank": 284,
+      "player": "-Viki-",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 561550
+    },
+    {
+      "rank": 285,
+      "player": "OneiOOO",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 559796
+    },
+    {
+      "rank": 286,
+      "player": "Анатолий777",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 558045
+    },
+    {
+      "rank": 287,
+      "player": "Атлет",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 556310
+    },
+    {
+      "rank": 288,
+      "player": "Eduard55",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 551710
+    },
+    {
+      "rank": 289,
+      "player": "CapitalB",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 542426
+    },
+    {
+      "rank": 290,
+      "player": "Gens",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 541342
+    },
+    {
+      "rank": 291,
+      "player": "воанчик",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 537192
+    },
+    {
+      "rank": 292,
+      "player": "Diman1744",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 534470
+    },
+    {
+      "rank": 293,
+      "player": "Anderdas",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 532590
+    },
+    {
+      "rank": 294,
+      "player": "GrzegorzPL",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 530762
+    },
+    {
+      "rank": 295,
+      "player": "Aragones",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 530558
+    },
+    {
+      "rank": 296,
+      "player": "ROMANIA",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 530098
+    },
+    {
+      "rank": 297,
+      "player": "Shvepen",
+      "tag": "WEB",
+      "alliance": "RussianWEB",
+      "server": 106,
+      "points": 528268
+    },
+    {
+      "rank": 298,
+      "player": "Flo",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 526630
+    },
+    {
+      "rank": 299,
+      "player": "Anthlan",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 523910
+    },
+    {
+      "rank": 300,
+      "player": "MAGNO",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 523443
+    },
+    {
+      "rank": 301,
+      "player": "KARMUS",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 521562
+    },
+    {
+      "rank": 302,
+      "player": "blToN",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 521556
+    },
+    {
+      "rank": 303,
+      "player": "sllko",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 520550
+    },
+    {
+      "rank": 304,
+      "player": "한핑구",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 499434
+    },
+    {
+      "rank": 305,
+      "player": "СэрЙожик",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 497710
+    },
+    {
+      "rank": 306,
+      "player": "NesOl",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 494360
+    },
+    {
+      "rank": 307,
+      "player": "Deoniska52",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 493990
+    },
+    {
+      "rank": 308,
+      "player": "✪2GUN✪개",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 489970
+    },
+    {
+      "rank": 309,
+      "player": "🩸ⒶⓃⒶⓁⓅⒶⒾⓃ🩸",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 486159
+    },
+    {
+      "rank": 310,
+      "player": "°SUN°",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 485744
+    },
+    {
+      "rank": 311,
+      "player": "RocksJohn",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 483900
+    },
+    {
+      "rank": 312,
+      "player": "Тоник",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 482314
+    },
+    {
+      "rank": 313,
+      "player": "Tr3vl",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 481974
+    },
+    {
+      "rank": 314,
+      "player": "-stvol-",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 480980
+    },
+    {
+      "rank": 315,
+      "player": "MK대디",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 477900
+    },
+    {
+      "rank": 316,
+      "player": "xxxJokerxxx",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 477314
+    },
+    {
+      "rank": 317,
+      "player": "littlemoo",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 475134
+    },
+    {
+      "rank": 318,
+      "player": "urtestim",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 475021
+    },
+    {
+      "rank": 319,
+      "player": "Sverdlov",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 474510
+    },
+    {
+      "rank": 320,
+      "player": "bygaga37",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 470374
+    },
+    {
+      "rank": 321,
+      "player": "amariq",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 466340
+    },
+    {
+      "rank": 322,
+      "player": "Кеша",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 465434
+    },
+    {
+      "rank": 323,
+      "player": "ARIN",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 464700
+    },
+    {
+      "rank": 324,
+      "player": "Елена67",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 464377
+    },
+    {
+      "rank": 325,
+      "player": "Tata04666",
+      "tag": "SHIM",
+      "alliance": "ShadowImperium",
+      "server": 106,
+      "points": 464000
+    },
+    {
+      "rank": 326,
+      "player": "Nuker73",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 462844
+    },
+    {
+      "rank": 327,
+      "player": "xDeSiiX",
+      "tag": "Z1Z",
+      "alliance": "Муравейник",
+      "server": 106,
+      "points": 461010
+    },
+    {
+      "rank": 328,
+      "player": "Ливик05",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 460060
+    },
+    {
+      "rank": 329,
+      "player": "Bushman",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 458026
+    },
+    {
+      "rank": 330,
+      "player": "Sergi074",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 457375
+    },
+    {
+      "rank": 331,
+      "player": "DiTi",
+      "tag": "Z1Z",
+      "alliance": "Муравейник",
+      "server": 106,
+      "points": 456978
+    },
+    {
+      "rank": 332,
+      "player": "평경장",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 456480
+    },
+    {
+      "rank": 333,
+      "player": "Gusimu",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 456002
+    },
+    {
+      "rank": 334,
+      "player": "Mikusha",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 452330
+    },
+    {
+      "rank": 335,
+      "player": "Нюра1986",
+      "tag": "WaY",
+      "alliance": "Путькзвезде",
+      "server": 106,
+      "points": 449540
+    },
+    {
+      "rank": 336,
+      "player": "♤Катерина♤",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 447862
+    },
+    {
+      "rank": 337,
+      "player": "Владомир",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 443346
+    },
+    {
+      "rank": 338,
+      "player": "FASI",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 443250
+    },
+    {
+      "rank": 339,
+      "player": "Dimonsud",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 443184
+    },
+    {
+      "rank": 340,
+      "player": "МАЛЫШ1",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 442896
+    },
+    {
+      "rank": 341,
+      "player": "Арман",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 441020
+    },
+    {
+      "rank": 342,
+      "player": "-duke-",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 439108
+    },
+    {
+      "rank": 343,
+      "player": "RastamaN1997",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 436390
+    },
+    {
+      "rank": 344,
+      "player": "PyroMan☠",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 430065
+    },
+    {
+      "rank": 345,
+      "player": "Panfi158",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 428850
+    },
+    {
+      "rank": 346,
+      "player": "NightcrawIer8",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 426498
+    },
+    {
+      "rank": 347,
+      "player": "ДюдюкА",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 425680
+    },
+    {
+      "rank": 348,
+      "player": "-ГруТ-",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 424384
+    },
+    {
+      "rank": 349,
+      "player": "Камиила",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 423964
+    },
+    {
+      "rank": 350,
+      "player": "Кракозяблик",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 420273
+    },
+    {
+      "rank": 351,
+      "player": "Kaa",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 420030
+    },
+    {
+      "rank": 352,
+      "player": "НАУКО",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 418110
+    },
+    {
+      "rank": 353,
+      "player": "Большойпони",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 417950
+    },
+    {
+      "rank": 354,
+      "player": "Ninush♡",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 417761
+    },
+    {
+      "rank": 355,
+      "player": "Shant36",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 416900
+    },
+    {
+      "rank": 356,
+      "player": "KAKTYS",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 416410
+    },
+    {
+      "rank": 357,
+      "player": "Fxrui",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 416328
+    },
+    {
+      "rank": 358,
+      "player": "umarsi",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 415574
+    },
+    {
+      "rank": 359,
+      "player": "NURI",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 408450
+    },
+    {
+      "rank": 360,
+      "player": "BorisBIade",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 405110
+    },
+    {
+      "rank": 361,
+      "player": "MIZUK1-26",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 405080
+    },
+    {
+      "rank": 362,
+      "player": "🦋⁂LISA⁂🦋",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 402448
+    },
+    {
+      "rank": 363,
+      "player": "Omayra",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 399670
+    },
+    {
+      "rank": 364,
+      "player": "Ångela",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 395308
+    },
+    {
+      "rank": 365,
+      "player": "АиСт",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 393746
+    },
+    {
+      "rank": 366,
+      "player": "Chris",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 393170
+    },
+    {
+      "rank": 367,
+      "player": "Сокол74",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 392260
+    },
+    {
+      "rank": 368,
+      "player": "Sovixxx",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 388960
+    },
+    {
+      "rank": 369,
+      "player": "ЗелёныйКот",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 386828
+    },
+    {
+      "rank": 370,
+      "player": "max596",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 386260
+    },
+    {
+      "rank": 371,
+      "player": "САН-САНЫЧ",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 384626
+    },
+    {
+      "rank": 372,
+      "player": "-Channie-",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 383150
+    },
+    {
+      "rank": 373,
+      "player": "Натик78",
+      "tag": "WEB",
+      "alliance": "RussianWEB",
+      "server": 106,
+      "points": 382484
+    },
+    {
+      "rank": 374,
+      "player": "Mzungu72",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 379530
+    },
+    {
+      "rank": 375,
+      "player": "Arsena12c3",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 378140
+    },
+    {
+      "rank": 376,
+      "player": "D-A-N-N-Y",
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "points": 377160
+    },
+    {
+      "rank": 377,
+      "player": "Adrian1844",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 375265
+    },
+    {
+      "rank": 378,
+      "player": "TomAraya",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 373600
+    },
+    {
+      "rank": 379,
+      "player": "живиумрииснова",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 372894
+    },
+    {
+      "rank": 380,
+      "player": "lamGROOT",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 366997
+    },
+    {
+      "rank": 381,
+      "player": "Олькин",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 362825
+    },
+    {
+      "rank": 382,
+      "player": "Tyu15",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 362180
+    },
+    {
+      "rank": 383,
+      "player": "Масенька",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 358898
+    },
+    {
+      "rank": 384,
+      "player": "Queen-J",
+      "tag": "KINS",
+      "alliance": "Kingsa",
+      "server": 106,
+      "points": 358303
+    },
+    {
+      "rank": 385,
+      "player": "CHANGAN020",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 357674
+    },
+    {
+      "rank": 386,
+      "player": "Джекис",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 353770
+    },
+    {
+      "rank": 387,
+      "player": "ЗлО",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 350344
+    },
+    {
+      "rank": 388,
+      "player": "Serebanr",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 348754
+    },
+    {
+      "rank": 389,
+      "player": "seriikardinal",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 348340
+    },
+    {
+      "rank": 390,
+      "player": "Лесник60",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 347860
+    },
+    {
+      "rank": 391,
+      "player": "ГротТт",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 346770
+    },
+    {
+      "rank": 392,
+      "player": "mong0173",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 345879
+    },
+    {
+      "rank": 393,
+      "player": "Aleks20261",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 342910
+    },
+    {
+      "rank": 394,
+      "player": "zcp",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 340756
+    },
+    {
+      "rank": 395,
+      "player": "Korall",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 340060
+    },
+    {
+      "rank": 396,
+      "player": "ShaqZiIa",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 339160
+    },
+    {
+      "rank": 397,
+      "player": "Jacky988",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 335290
+    },
+    {
+      "rank": 398,
+      "player": "AlexOtr",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 333100
+    },
+    {
+      "rank": 399,
+      "player": "Олёна",
+      "tag": "TTNS",
+      "alliance": "ТИТАНЫзаMIR",
+      "server": 106,
+      "points": 332644
+    },
+    {
+      "rank": 400,
+      "player": "bores",
+      "tag": "TTNS",
+      "alliance": "ТИТАНЫзаMIR",
+      "server": 106,
+      "points": 332270
+    },
+    {
+      "rank": 401,
+      "player": "СЕХМЕТ",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 328900
+    },
+    {
+      "rank": 402,
+      "player": "Dimasuk",
+      "tag": "Fail",
+      "alliance": "EpicFail",
+      "server": 106,
+      "points": 325830
+    },
+    {
+      "rank": 403,
+      "player": "PSS555",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 324273
+    },
+    {
+      "rank": 404,
+      "player": "Miraaaa",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 322652
+    },
+    {
+      "rank": 405,
+      "player": "Estudiantes",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 322448
+    },
+    {
+      "rank": 406,
+      "player": "натajka",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 321000
+    },
+    {
+      "rank": 407,
+      "player": "GrandFatherNurgI",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 320760
+    },
+    {
+      "rank": 408,
+      "player": "Dimidr0136",
+      "tag": "Z1Z",
+      "alliance": "Муравейник",
+      "server": 106,
+      "points": 318590
+    },
+    {
+      "rank": 409,
+      "player": "Nakhodka",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 312200
+    },
+    {
+      "rank": 410,
+      "player": "FiG",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 308300
+    },
+    {
+      "rank": 411,
+      "player": "Зуу",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 305410
+    },
+    {
+      "rank": 412,
+      "player": "m014yn",
+      "tag": "Ccc",
+      "alliance": "СиськиСидниСуини",
+      "server": 106,
+      "points": 305380
+    },
+    {
+      "rank": 413,
+      "player": "Emreayse",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 302368
+    },
+    {
+      "rank": 414,
+      "player": "KoZaEb",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 301720
+    },
+    {
+      "rank": 415,
+      "player": "Jupiter7",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 301055
+    },
+    {
+      "rank": 416,
+      "player": "танкроп",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 297880
+    },
+    {
+      "rank": 417,
+      "player": "Federiky",
+      "tag": "Glav",
+      "alliance": "glavkom7",
+      "server": 105,
+      "points": 295076
+    },
+    {
+      "rank": 418,
+      "player": "LobosS",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 294250
+    },
+    {
+      "rank": 419,
+      "player": "xxxDYGJIxxx",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 293490
+    },
+    {
+      "rank": 420,
+      "player": "МаринаКа",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 289388
+    },
+    {
+      "rank": 421,
+      "player": "Зажигалка",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 289310
+    },
+    {
+      "rank": 422,
+      "player": "Eidelon0",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 289200
+    },
+    {
+      "rank": 423,
+      "player": "Бөркөт",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 288750
+    },
+    {
+      "rank": 424,
+      "player": "Georgll",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 283450
+    },
+    {
+      "rank": 425,
+      "player": "fogel",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 282860
+    },
+    {
+      "rank": 426,
+      "player": "Светти",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 282810
+    },
+    {
+      "rank": 427,
+      "player": "OniBes",
+      "tag": "Ccc",
+      "alliance": "СиськиСидниСуини",
+      "server": 106,
+      "points": 281746
+    },
+    {
+      "rank": 428,
+      "player": "GAZANIA",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 281380
+    },
+    {
+      "rank": 429,
+      "player": "Тортик",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 278510
+    },
+    {
+      "rank": 430,
+      "player": "Den39рус",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 277698
+    },
+    {
+      "rank": 431,
+      "player": "Грех",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 276890
+    },
+    {
+      "rank": 432,
+      "player": "shimo-",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 276144
+    },
+    {
+      "rank": 433,
+      "player": "Аделян",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 275440
+    },
+    {
+      "rank": 434,
+      "player": "Хромосома",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 267890
+    },
+    {
+      "rank": 435,
+      "player": "Флекси",
+      "tag": "TTNS",
+      "alliance": "ТИТАНЫзаMIR",
+      "server": 106,
+      "points": 265458
+    },
+    {
+      "rank": 436,
+      "player": "Tor13",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 264140
+    },
+    {
+      "rank": 437,
+      "player": "SvaROg",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 261450
+    },
+    {
+      "rank": 438,
+      "player": "Fiorent",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 260355
+    },
+    {
+      "rank": 439,
+      "player": "ksyusha64",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 260270
+    },
+    {
+      "rank": 440,
+      "player": "comm19",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 259900
+    },
+    {
+      "rank": 441,
+      "player": "setgio",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 258840
+    },
+    {
+      "rank": 442,
+      "player": "Oleg05197",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 258747
+    },
+    {
+      "rank": 443,
+      "player": "Розбик",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 258235
+    },
+    {
+      "rank": 444,
+      "player": "ДжиперсКриперсс",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 253848
+    },
+    {
+      "rank": 445,
+      "player": "mige101",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 253690
+    },
+    {
+      "rank": 446,
+      "player": "RastiJah",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 253543
+    },
+    {
+      "rank": 447,
+      "player": "Viteek",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 246105
+    },
+    {
+      "rank": 448,
+      "player": "Вечно",
+      "tag": "Z1Z",
+      "alliance": "Муравейник",
+      "server": 106,
+      "points": 239450
+    },
+    {
+      "rank": 449,
+      "player": "TreverK",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 238310
+    },
+    {
+      "rank": 450,
+      "player": "Ялеся",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 236124
+    },
+    {
+      "rank": 451,
+      "player": "Pukalka",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 235850
+    },
+    {
+      "rank": 452,
+      "player": "АкеллаМахнул",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 232440
+    },
+    {
+      "rank": 453,
+      "player": "Такова-Жизнь",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 230870
+    },
+    {
+      "rank": 454,
+      "player": "Respektt",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 230210
+    },
+    {
+      "rank": 455,
+      "player": "하리옹",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 229930
+    },
+    {
+      "rank": 456,
+      "player": "mangtomas",
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "points": 229747
+    },
+    {
+      "rank": 457,
+      "player": "psihodelicwhite",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 229227
+    },
+    {
+      "rank": 458,
+      "player": "Maxmilian777",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 229120
+    },
+    {
+      "rank": 459,
+      "player": "-MyMajesty-",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 228136
+    },
+    {
+      "rank": 460,
+      "player": "MyuVyat",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 227615
+    },
+    {
+      "rank": 461,
+      "player": "Скульд",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 224700
+    },
+    {
+      "rank": 462,
+      "player": "AndyNg",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 224580
+    },
+    {
+      "rank": 463,
+      "player": "Машуня87",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 222190
+    },
+    {
+      "rank": 464,
+      "player": "kujo",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 221320
+    },
+    {
+      "rank": 465,
+      "player": "DaVinci♡",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 220300
+    },
+    {
+      "rank": 466,
+      "player": "Басен",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 218970
+    },
+    {
+      "rank": 467,
+      "player": "G-IIO",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 217790
+    },
+    {
+      "rank": 468,
+      "player": "Qwertyd",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 217290
+    },
+    {
+      "rank": 469,
+      "player": "Killergruppe",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 216621
+    },
+    {
+      "rank": 470,
+      "player": "PJFlash",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 214850
+    },
+    {
+      "rank": 471,
+      "player": "Markus78",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 211270
+    },
+    {
+      "rank": 472,
+      "player": "Tanya1616",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 210393
+    },
+    {
+      "rank": 473,
+      "player": "Таиса",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 209740
+    },
+    {
+      "rank": 474,
+      "player": "DOMOVENOK",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 207405
+    },
+    {
+      "rank": 475,
+      "player": "Doktorr",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 207080
+    },
+    {
+      "rank": 476,
+      "player": "⚔Вячеслав⚔",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 206182
+    },
+    {
+      "rank": 477,
+      "player": "ruslan-chelny",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 205820
+    },
+    {
+      "rank": 478,
+      "player": "McPunisher",
+      "tag": "CCE",
+      "alliance": "Celestra",
+      "server": 105,
+      "points": 205720
+    },
+    {
+      "rank": 479,
+      "player": "Джонни911",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 204920
+    },
+    {
+      "rank": 480,
+      "player": "Gamma1514",
+      "tag": "COB",
+      "alliance": "ConcilioBlanco",
+      "server": 105,
+      "points": 203440
+    },
+    {
+      "rank": 481,
+      "player": "кент1234567",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 202720
+    },
+    {
+      "rank": 482,
+      "player": "Zotich",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 200520
+    },
+    {
+      "rank": 483,
+      "player": "КНУТ",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 199456
+    },
+    {
+      "rank": 484,
+      "player": "Omskiy55",
+      "tag": "CFL",
+      "alliance": "CasualFreeLancers",
+      "server": 105,
+      "points": 199382
+    },
+    {
+      "rank": 485,
+      "player": "ASS78",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 198345
+    },
+    {
+      "rank": 486,
+      "player": "кирильчик",
+      "tag": "Ccc",
+      "alliance": "СиськиСидниСуини",
+      "server": 106,
+      "points": 197790
+    },
+    {
+      "rank": 487,
+      "player": "krystianl 989",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 197280
+    },
+    {
+      "rank": 488,
+      "player": "Ефим058",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 194320
+    },
+    {
+      "rank": 489,
+      "player": "КРИК",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 192425
+    },
+    {
+      "rank": 490,
+      "player": "HARANOR",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 190351
+    },
+    {
+      "rank": 491,
+      "player": "Irisated",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 183524
+    },
+    {
+      "rank": 492,
+      "player": "🖤TRIX",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 181670
+    },
+    {
+      "rank": 493,
+      "player": "Макс136рус",
+      "tag": "Crm",
+      "alliance": "Cyprym",
+      "server": 105,
+      "points": 180880
+    },
+    {
+      "rank": 494,
+      "player": "schens",
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "points": 180690
+    },
+    {
+      "rank": 495,
+      "player": "IZZKW",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 180440
+    },
+    {
+      "rank": 496,
+      "player": "MiladHichkas",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 179910
+    },
+    {
+      "rank": 497,
+      "player": "Shuma-Den",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 177130
+    },
+    {
+      "rank": 498,
+      "player": "Domovoy58",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 175890
+    },
+    {
+      "rank": 499,
+      "player": "시간의끝",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 175440
+    },
+    {
+      "rank": 500,
+      "player": "dudelll",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 174940
+    },
+    {
+      "rank": 501,
+      "player": "LexKenig",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 173845
+    },
+    {
+      "rank": 502,
+      "player": "Vorondim",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 170350
+    },
+    {
+      "rank": 503,
+      "player": "Uinoga",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 169150
+    },
+    {
+      "rank": 504,
+      "player": "kazanl",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 167500
+    },
+    {
+      "rank": 505,
+      "player": "pikitator",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 166828
+    },
+    {
+      "rank": 506,
+      "player": "Малоярославец",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 166095
+    },
+    {
+      "rank": 507,
+      "player": "경기도파주",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 165550
+    },
+    {
+      "rank": 508,
+      "player": "Romastrike",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 165183
+    },
+    {
+      "rank": 509,
+      "player": "Poppllon",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 163713
+    },
+    {
+      "rank": 510,
+      "player": "AndreRazvedos",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 162870
+    },
+    {
+      "rank": 511,
+      "player": "Израил",
+      "tag": "TTNS",
+      "alliance": "ТИТАНЫзаMIR",
+      "server": 106,
+      "points": 160845
+    },
+    {
+      "rank": 512,
+      "player": "чинчопа",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 158900
+    },
+    {
+      "rank": 513,
+      "player": "Gugimagon",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 158500
+    },
+    {
+      "rank": 514,
+      "player": "Sk00009",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 148750
+    },
+    {
+      "rank": 515,
+      "player": "Lod9999",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 147810
+    },
+    {
+      "rank": 516,
+      "player": "Stalingrad1943",
+      "tag": "WEB",
+      "alliance": "RussianWEB",
+      "server": 106,
+      "points": 147698
+    },
+    {
+      "rank": 517,
+      "player": "MayaGabi",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 146308
+    },
+    {
+      "rank": 518,
+      "player": "Антоха44",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 145550
+    },
+    {
+      "rank": 519,
+      "player": "Осень",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 139360
+    },
+    {
+      "rank": 520,
+      "player": "RicherSAW",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 136675
+    },
+    {
+      "rank": 521,
+      "player": "Lias",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 135780
+    },
+    {
+      "rank": 522,
+      "player": "|||Gothel|||",
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "points": 135078
+    },
+    {
+      "rank": 523,
+      "player": "Rnoozz",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 133295
+    },
+    {
+      "rank": 524,
+      "player": "Callonev",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 128410
+    },
+    {
+      "rank": 525,
+      "player": "백골단",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 128339
+    },
+    {
+      "rank": 526,
+      "player": "Агент55",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 128240
+    },
+    {
+      "rank": 527,
+      "player": "MasterYodaSW",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 127300
+    },
+    {
+      "rank": 528,
+      "player": "ErikaPfknR",
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "points": 126260
+    },
+    {
+      "rank": 529,
+      "player": "slippie",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 125720
+    },
+    {
+      "rank": 530,
+      "player": "zobaСПбРФ",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 120000
+    },
+    {
+      "rank": 531,
+      "player": "Sok0177",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 118440
+    },
+    {
+      "rank": 532,
+      "player": "Moussou",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 117960
+    },
+    {
+      "rank": 533,
+      "player": "Bezlat",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 114100
+    },
+    {
+      "rank": 534,
+      "player": "MichailVictor",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 114028
+    },
+    {
+      "rank": 535,
+      "player": "зув",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 113000
+    },
+    {
+      "rank": 536,
+      "player": "Дым",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 112000
+    },
+    {
+      "rank": 537,
+      "player": "ArveNN",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 111170
+    },
+    {
+      "rank": 538,
+      "player": "Apex-Predator",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 110720
+    },
+    {
+      "rank": 539,
+      "player": "Danie117",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 109013
+    },
+    {
+      "rank": 540,
+      "player": "DEVILALEKS666",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 109000
+    },
+    {
+      "rank": 541,
+      "player": "BUCHIII",
+      "tag": "Link",
+      "alliance": "QwertyHokage",
+      "server": 106,
+      "points": 108025
+    },
+    {
+      "rank": 542,
+      "player": "Kokl",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 107593
+    },
+    {
+      "rank": 543,
+      "player": "сокол1",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 107500
+    },
+    {
+      "rank": 544,
+      "player": "GreF",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 107430
+    },
+    {
+      "rank": 545,
+      "player": "——5 BOSS—",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 107000
+    },
+    {
+      "rank": 546,
+      "player": "xxNaPrikoIexx",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 104950
+    },
+    {
+      "rank": 547,
+      "player": "Fi1999",
+      "tag": "TTNS",
+      "alliance": "ТИТАНЫзаMIR",
+      "server": 106,
+      "points": 102500
+    },
+    {
+      "rank": 548,
+      "player": "Denskiy",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 102270
+    },
+    {
+      "rank": 549,
+      "player": "БунтА෴Ӄă❝LZRR❝",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 101650
+    },
+    {
+      "rank": 550,
+      "player": "Трандулятор",
+      "tag": "Crm",
+      "alliance": "Cyprym",
+      "server": 105,
+      "points": 100000
+    },
+    {
+      "rank": 551,
+      "player": "Фермеробой",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 99500
+    },
+    {
+      "rank": 552,
+      "player": "BJ0069",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 94793
+    },
+    {
+      "rank": 553,
+      "player": "April",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 94460
+    },
+    {
+      "rank": 554,
+      "player": "BeathMode",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 93390
+    },
+    {
+      "rank": 555,
+      "player": "🤍JuliyaWax🤍",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 90550
+    },
+    {
+      "rank": 556,
+      "player": "ryuuu",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 90290
+    },
+    {
+      "rank": 557,
+      "player": "ДимонГуф",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 89462
+    },
+    {
+      "rank": 558,
+      "player": "zu333",
+      "tag": "Srg",
+      "alliance": "SiRAGI",
+      "server": 106,
+      "points": 86580
+    },
+    {
+      "rank": 559,
+      "player": "Istorian",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 84582
+    },
+    {
+      "rank": 560,
+      "player": "NOMAD61",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 80047
+    },
+    {
+      "rank": 561,
+      "player": "Jadelsis",
+      "tag": "7pM",
+      "alliance": "ALLIANCES",
+      "server": 105,
+      "points": 79150
+    },
+    {
+      "rank": 562,
+      "player": "Варек",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 79000
+    },
+    {
+      "rank": 563,
+      "player": "HARL",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 77500
+    },
+    {
+      "rank": 564,
+      "player": "MaxxL",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 76800
+    },
+    {
+      "rank": 565,
+      "player": "МоRячокPopeye",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 75840
+    },
+    {
+      "rank": 566,
+      "player": "Jytxc",
+      "tag": "WEB",
+      "alliance": "RussianWEB",
+      "server": 106,
+      "points": 75560
+    },
+    {
+      "rank": 567,
+      "player": "AwanjXIX",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 75222
+    },
+    {
+      "rank": 568,
+      "player": "Vinyll",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 73550
+    },
+    {
+      "rank": 569,
+      "player": "«мика»",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 72520
+    },
+    {
+      "rank": 570,
+      "player": "Ifiaki",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 72300
+    },
+    {
+      "rank": 571,
+      "player": "TheGringe",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 70680
+    },
+    {
+      "rank": 572,
+      "player": "nastyku",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 68240
+    },
+    {
+      "rank": 573,
+      "player": "carim",
+      "tag": "ANGd",
+      "alliance": "ABAHrAPA",
+      "server": 112,
+      "points": 68000
+    },
+    {
+      "rank": 574,
+      "player": "Willwood777",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 68000
+    },
+    {
+      "rank": 575,
+      "player": "melmaxy",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 68000
+    },
+    {
+      "rank": 576,
+      "player": "KTM",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 68000
+    },
+    {
+      "rank": 577,
+      "player": "Elicia",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 67815
+    },
+    {
+      "rank": 578,
+      "player": "Gall1111",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 65930
+    },
+    {
+      "rank": 579,
+      "player": "MiSSAKapriZZ",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 64700
+    },
+    {
+      "rank": 580,
+      "player": "Capundies",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 64110
+    },
+    {
+      "rank": 581,
+      "player": "Klej",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 63420
+    },
+    {
+      "rank": 582,
+      "player": "SvinkaPeppa",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 62600
+    },
+    {
+      "rank": 583,
+      "player": "Huga2442",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 61550
+    },
+    {
+      "rank": 584,
+      "player": "ShadowFX",
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "points": 60998
+    },
+    {
+      "rank": 585,
+      "player": "djoniwer",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 60770
+    },
+    {
+      "rank": 586,
+      "player": "Lebo",
+      "tag": "Gran",
+      "alliance": "nuovaltalia",
+      "server": 105,
+      "points": 60722
+    },
+    {
+      "rank": 587,
+      "player": "alex035",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 60602
+    },
+    {
+      "rank": 588,
+      "player": "Víkingrinn",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 59507
+    },
+    {
+      "rank": 589,
+      "player": "Dur086duro",
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "points": 58500
+    },
+    {
+      "rank": 590,
+      "player": "YourMumsCity",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 57376
+    },
+    {
+      "rank": 591,
+      "player": "멸공카페",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 56580
+    },
+    {
+      "rank": 592,
+      "player": "Magnus2",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 56450
+    },
+    {
+      "rank": 593,
+      "player": "미리네",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 55150
+    },
+    {
+      "rank": 594,
+      "player": "Datos",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 53735
+    },
+    {
+      "rank": 595,
+      "player": "Commander1Yfdgwx",
+      "tag": "B26",
+      "alliance": "Brasi126",
+      "server": 105,
+      "points": 53684
+    },
+    {
+      "rank": 596,
+      "player": "Commander1X6BrwB",
+      "tag": "ADG",
+      "alliance": "asdfghj",
+      "server": 105,
+      "points": 53489
+    },
+    {
+      "rank": 597,
+      "player": "Кузмич1",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 53204
+    },
+    {
+      "rank": 598,
+      "player": "-Salman-",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 53090
+    },
+    {
+      "rank": 599,
+      "player": "лоракрис",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 52200
+    },
+    {
+      "rank": 600,
+      "player": "Mercenari01982",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 48426
+    },
+    {
+      "rank": 601,
+      "player": "Asya777",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 47645
+    },
+    {
+      "rank": 602,
+      "player": "Вадим1991",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 47392
+    },
+    {
+      "rank": 603,
+      "player": "Лука03",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 46394
+    },
+    {
+      "rank": 604,
+      "player": "Sandr046",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 45500
+    },
+    {
+      "rank": 605,
+      "player": "ludochek34ft",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 44080
+    },
+    {
+      "rank": 606,
+      "player": "다음생은어부",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 43740
+    },
+    {
+      "rank": 607,
+      "player": "김유정",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 43300
+    },
+    {
+      "rank": 608,
+      "player": "Arrch",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 42290
+    },
+    {
+      "rank": 609,
+      "player": "Boudiccaa",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 42220
+    },
+    {
+      "rank": 610,
+      "player": "Godcity",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 41850
+    },
+    {
+      "rank": 611,
+      "player": "Commander1XMKmnf",
+      "tag": "phe",
+      "alliance": "Meregali",
+      "server": 105,
+      "points": 41688
+    },
+    {
+      "rank": 612,
+      "player": "Maks05",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 41075
+    },
+    {
+      "rank": 613,
+      "player": "Рубироид",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 40735
+    },
+    {
+      "rank": 614,
+      "player": "Echovirus",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 38780
+    },
+    {
+      "rank": 615,
+      "player": "MEHEMMET",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 37598
+    },
+    {
+      "rank": 616,
+      "player": "hiddej",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 37310
+    },
+    {
+      "rank": 617,
+      "player": "D}OZA",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 37010
+    },
+    {
+      "rank": 618,
+      "player": "ПИВНАЯФЕЯ",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 36950
+    },
+    {
+      "rank": 619,
+      "player": "~LunnaYa~",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 36550
+    },
+    {
+      "rank": 620,
+      "player": "EVgenius",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 36400
+    },
+    {
+      "rank": 621,
+      "player": "нюрка91",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 36025
+    },
+    {
+      "rank": 622,
+      "player": "-85-",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 35000
+    },
+    {
+      "rank": 623,
+      "player": "Ta82",
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "points": 34000
+    },
+    {
+      "rank": 624,
+      "player": "Джонвар",
+      "tag": "Fail",
+      "alliance": "EpicFail",
+      "server": 106,
+      "points": 34000
+    },
+    {
+      "rank": 625,
+      "player": "Momentom-v-more",
+      "tag": "Kab",
+      "alliance": "Кабаны",
+      "server": 106,
+      "points": 33000
+    },
+    {
+      "rank": 626,
+      "player": "КрасиваЯ",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 32425
+    },
+    {
+      "rank": 627,
+      "player": "Sergeylll",
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "points": 31010
+    },
+    {
+      "rank": 628,
+      "player": "КсееениЯ",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 30000
+    },
+    {
+      "rank": 629,
+      "player": "Malevich",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 29000
+    },
+    {
+      "rank": 630,
+      "player": "крайслер99",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 28557
+    },
+    {
+      "rank": 631,
+      "player": "Alexfl",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 632,
+      "player": "kasperkras",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 633,
+      "player": "Maxonishe54",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 634,
+      "player": "НеУнылка",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 635,
+      "player": "svoi36",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 636,
+      "player": "Долбанутый",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 637,
+      "player": "Pop3y3",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 638,
+      "player": "DfSMWe",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 639,
+      "player": "androp",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 640,
+      "player": "LediDragon",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 641,
+      "player": "zloydiman",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 642,
+      "player": "Nastya•25",
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 643,
+      "player": "охранатруда",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 644,
+      "player": "Suda-idi",
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "points": 28500
+    },
+    {
+      "rank": 645,
+      "player": "Феерия",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 28080
+    },
+    {
+      "rank": 646,
+      "player": "Лилит",
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "points": 27173
+    },
+    {
+      "rank": 647,
+      "player": "GoAtBB",
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "points": 25302
+    },
+    {
+      "rank": 648,
+      "player": "Kiasu",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 25180
+    },
+    {
+      "rank": 649,
+      "player": "ЗимнийstrelokTut",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 24410
+    },
+    {
+      "rank": 650,
+      "player": "FromSurvivaI",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 22980
+    },
+    {
+      "rank": 651,
+      "player": "СОва",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 21560
+    },
+    {
+      "rank": 652,
+      "player": "CHE★",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 21520
+    },
+    {
+      "rank": 653,
+      "player": "Опрок",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 20971
+    },
+    {
+      "rank": 654,
+      "player": "RezAi",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 20300
+    },
+    {
+      "rank": 655,
+      "player": "Mnogohash",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 19390
+    },
+    {
+      "rank": 656,
+      "player": "aligarx",
+      "tag": "fate",
+      "alliance": "Фатум",
+      "server": 106,
+      "points": 19065
+    },
+    {
+      "rank": 657,
+      "player": "Kabanrus",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 19000
+    },
+    {
+      "rank": 658,
+      "player": "batut",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 19000
+    },
+    {
+      "rank": 659,
+      "player": "IlyaFirst",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 19000
+    },
+    {
+      "rank": 660,
+      "player": "тата444",
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "points": 19000
+    },
+    {
+      "rank": 661,
+      "player": "Ловецснов",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 19000
+    },
+    {
+      "rank": 662,
+      "player": "BXFINEST21",
+      "tag": "CFL",
+      "alliance": "CasualFreeLancers",
+      "server": 105,
+      "points": 19000
+    },
+    {
+      "rank": 663,
+      "player": "LuCifeR666",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 19000
+    },
+    {
+      "rank": 664,
+      "player": "Liliatum",
+      "tag": "ADVR",
+      "alliance": "АВАНТЮРИСТЫ",
+      "server": 106,
+      "points": 18500
+    },
+    {
+      "rank": 665,
+      "player": "Angel-angel",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 17895
+    },
+    {
+      "rank": 666,
+      "player": "Slavikkpss",
+      "tag": "JUST",
+      "alliance": "justice",
+      "server": 106,
+      "points": 17631
+    },
+    {
+      "rank": 667,
+      "player": "LJC88",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 17028
+    },
+    {
+      "rank": 668,
+      "player": "JuliaDE11",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 17025
+    },
+    {
+      "rank": 669,
+      "player": "AmigoAydan",
+      "tag": "PVZ",
+      "alliance": "PureVictoryZone",
+      "server": 109,
+      "points": 17000
+    },
+    {
+      "rank": 670,
+      "player": "GreenDeIusion",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 16995
+    },
+    {
+      "rank": 671,
+      "player": "Nygard",
+      "tag": "CCE",
+      "alliance": "Celestra",
+      "server": 105,
+      "points": 16760
+    },
+    {
+      "rank": 672,
+      "player": "투야4848",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 16090
+    },
+    {
+      "rank": 673,
+      "player": "gaglaikeeeee",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 15000
+    },
+    {
+      "rank": 674,
+      "player": "FarisAIHaqq",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 11420
+    },
+    {
+      "rank": 675,
+      "player": "МастероК",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 10480
+    },
+    {
+      "rank": 676,
+      "player": "JitteryFour",
+      "tag": "CFL",
+      "alliance": "CasualFreeLancers",
+      "server": 105,
+      "points": 10300
+    },
+    {
+      "rank": 677,
+      "player": "MaximusDecimus7",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 10190
+    },
+    {
+      "rank": 678,
+      "player": "ПСИХ71",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 9964
+    },
+    {
+      "rank": 679,
+      "player": "M¥štïqüe",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 9720
+    },
+    {
+      "rank": 680,
+      "player": "—",
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 681,
+      "player": "Afgano",
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 682,
+      "player": "☆MilkyWay☆",
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 683,
+      "player": "HE4AiHO",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 684,
+      "player": "Серафимыч",
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 685,
+      "player": "Павлик195",
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 686,
+      "player": "Meri888",
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "points": 9500
+    },
+    {
+      "rank": 687,
+      "player": "acioushibbie",
+      "tag": "BOD",
+      "alliance": "BubbleOrDie",
+      "server": 105,
+      "points": 8440
+    },
+    {
+      "rank": 688,
+      "player": "takeover",
+      "tag": "CCE",
+      "alliance": "Celestra",
+      "server": 105,
+      "points": 7380
+    },
+    {
+      "rank": 689,
+      "player": "ChanChesda",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 7250
+    },
+    {
+      "rank": 690,
+      "player": "QueenPoupi",
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "points": 6996
+    },
+    {
+      "rank": 691,
+      "player": "Shadowti",
+      "tag": "",
+      "alliance": "",
+      "server": 105,
+      "points": 6030
+    },
+    {
+      "rank": 692,
+      "player": "ВаЛеРия",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 5350
+    },
+    {
+      "rank": 693,
+      "player": "FinalChapter",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 5060
+    },
+    {
+      "rank": 694,
+      "player": "aliceinchains",
+      "tag": "SUKI",
+      "alliance": "Akatsuki",
+      "server": 109,
+      "points": 4570
+    },
+    {
+      "rank": 695,
+      "player": "Malyuvka",
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "points": 3984
+    },
+    {
+      "rank": 696,
+      "player": "Sandman0519",
+      "tag": "2VB",
+      "alliance": "RidgeReapers",
+      "server": 105,
+      "points": 3570
+    },
+    {
+      "rank": 697,
+      "player": "Annafeeling",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 3330
+    },
+    {
+      "rank": 698,
+      "player": "THEKP",
+      "tag": "CFL",
+      "alliance": "CasualFreeLancers",
+      "server": 105,
+      "points": 3260
+    },
+    {
+      "rank": 699,
+      "player": "Poxyist64rus",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 3200
+    },
+    {
+      "rank": 700,
+      "player": "SanSiro",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 3110
+    },
+    {
+      "rank": 701,
+      "player": "GODRIC",
+      "tag": "2VB",
+      "alliance": "RidgeReapers",
+      "server": 105,
+      "points": 2899
+    },
+    {
+      "rank": 702,
+      "player": "tedblu",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 2500
+    },
+    {
+      "rank": 703,
+      "player": "Vanda129",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 2488
+    },
+    {
+      "rank": 704,
+      "player": "Fizzi72",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 2480
+    },
+    {
+      "rank": 705,
+      "player": "-SHÄNKS-",
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "points": 2410
+    },
+    {
+      "rank": 706,
+      "player": "Commander1Xp31i5",
+      "tag": "Gods",
+      "alliance": "Olympus",
+      "server": 105,
+      "points": 2368
+    },
+    {
+      "rank": 707,
+      "player": "LOVE-PUMP-4-LIFE",
+      "tag": "CFL",
+      "alliance": "CasualFreeLancers",
+      "server": 105,
+      "points": 1950
+    },
+    {
+      "rank": 708,
+      "player": "아현테크",
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "points": 1946
+    },
+    {
+      "rank": 709,
+      "player": "funi",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 1870
+    },
+    {
+      "rank": 710,
+      "player": "DarkRedArrow",
+      "tag": "CCE",
+      "alliance": "Celestra",
+      "server": 105,
+      "points": 1770
+    },
+    {
+      "rank": 711,
+      "player": "Commander1XICYPv",
+      "tag": "CLP",
+      "alliance": "Chilito",
+      "server": 105,
+      "points": 1422
+    },
+    {
+      "rank": 712,
+      "player": "911ジ",
+      "tag": "Lsa1",
+      "alliance": "서아패밀리",
+      "server": 105,
+      "points": 1380
+    },
+    {
+      "rank": 713,
+      "player": "DarlanR",
+      "tag": "FAV",
+      "alliance": "FavelaBR",
+      "server": 105,
+      "points": 1280
+    },
+    {
+      "rank": 714,
+      "player": "minsona",
+      "tag": "Glav",
+      "alliance": "glavkom7",
+      "server": 105,
+      "points": 1000
+    },
+    {
+      "rank": 715,
+      "player": "Margouillat",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 910
+    },
+    {
+      "rank": 716,
+      "player": "marlumar",
+      "tag": "PSO",
+      "alliance": "STOPWAR",
+      "server": 105,
+      "points": 720
+    },
+    {
+      "rank": 717,
+      "player": "jokes",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 710
+    },
+    {
+      "rank": 718,
+      "player": "НеЗайчик",
+      "tag": "4oR",
+      "alliance": "FlockOfRavens",
+      "server": 110,
+      "points": 650
+    },
+    {
+      "rank": 719,
+      "player": "언더갑",
+      "tag": "NOVa",
+      "alliance": "TryTry",
+      "server": 105,
+      "points": 640
+    },
+    {
+      "rank": 720,
+      "player": "Shaaz911",
+      "tag": "GDS",
+      "alliance": "IceandFire",
+      "server": 105,
+      "points": 456
+    },
+    {
+      "rank": 721,
+      "player": "Commander1WBMb5T",
+      "tag": "GGR1",
+      "alliance": "GGGR1",
+      "server": 105,
+      "points": 440
+    },
+    {
+      "rank": 722,
+      "player": "Rommelspagel",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 380
+    },
+    {
+      "rank": 723,
+      "player": "MaestroKen",
+      "tag": "",
+      "alliance": "",
+      "server": 105,
+      "points": 376
+    },
+    {
+      "rank": 724,
+      "player": "Skywalker1975",
+      "tag": "GREA",
+      "alliance": "GREAHSJR",
+      "server": 105,
+      "points": 351
+    },
+    {
+      "rank": 725,
+      "player": "JerMie",
+      "tag": "IHF",
+      "alliance": "StarrySky",
+      "server": 105,
+      "points": 342
+    },
+    {
+      "rank": 726,
+      "player": "LYKINS",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 342
+    },
+    {
+      "rank": 727,
+      "player": "Commander1YjJG9b",
+      "tag": "DDV",
+      "alliance": "USAAAAAA",
+      "server": 105,
+      "points": 340
+    },
+    {
+      "rank": 728,
+      "player": "Dariuus001",
+      "tag": "PAA",
+      "alliance": "paweif",
+      "server": 105,
+      "points": 320
+    },
+    {
+      "rank": 729,
+      "player": "Andys",
+      "tag": "PAA",
+      "alliance": "paweif",
+      "server": 105,
+      "points": 320
+    },
+    {
+      "rank": 730,
+      "player": "Commander1WILcRr",
+      "tag": "SWIV",
+      "alliance": "ANewHope",
+      "server": 105,
+      "points": 296
+    },
+    {
+      "rank": 731,
+      "player": "Commander1XDQvID",
+      "tag": "VtHt",
+      "alliance": "VolatileHunter",
+      "server": 105,
+      "points": 290
+    },
+    {
+      "rank": 732,
+      "player": "Kloli",
+      "tag": "CCE",
+      "alliance": "Celestra",
+      "server": 105,
+      "points": 280
+    },
+    {
+      "rank": 733,
+      "player": "naz8bhai",
+      "tag": "ADG",
+      "alliance": "asdfghj",
+      "server": 105,
+      "points": 270
+    },
+    {
+      "rank": 734,
+      "player": "BadAss1910",
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "points": 200
+    },
+    {
+      "rank": 735,
+      "player": "Svetlana6433",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 198
+    },
+    {
+      "rank": 736,
+      "player": "DANC",
+      "tag": "COB",
+      "alliance": "ConcilioBlanco",
+      "server": 105,
+      "points": 153
+    },
+    {
+      "rank": 737,
+      "player": "SirDarko",
+      "tag": "966",
+      "alliance": "Przysi6}ek",
+      "server": 105,
+      "points": 140
+    },
+    {
+      "rank": 738,
+      "player": "Commander1XRHeXf",
+      "tag": "IHF",
+      "alliance": "StarrySky",
+      "server": 105,
+      "points": 138
+    },
+    {
+      "rank": 739,
+      "player": "Commander1XIGfmV",
+      "tag": "BKF",
+      "alliance": "AssaultSquadS",
+      "server": 105,
+      "points": 136
+    },
+    {
+      "rank": 740,
+      "player": "Yautja-Raptor",
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "points": 110
+    },
+    {
+      "rank": 741,
+      "player": "VODOLEY79",
+      "tag": "PSO",
+      "alliance": "STOPWAR",
+      "server": 105,
+      "points": 90
+    },
+    {
+      "rank": 742,
+      "player": "Banzaj",
+      "tag": "Nio",
+      "alliance": "Nightowls",
+      "server": 105,
+      "points": 90
+    },
+    {
+      "rank": 743,
+      "player": "Willi 11",
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "points": 70
+    },
+    {
+      "rank": 744,
+      "player": "Ims",
+      "tag": "NOVa",
+      "alliance": "TryTry",
+      "server": 105,
+      "points": 60
+    },
+    {
+      "rank": 745,
+      "player": "Commander1WUzJ1f",
+      "tag": "AP0",
+      "alliance": "ActivePlayersOnly",
+      "server": 105,
+      "points": 60
+    }
+  ],
+  "alliances": [
+    {
+      "tag": "GGR",
+      "alliance": "GamerGirlsRule",
+      "server": 105,
+      "members": 96,
+      "power": 6991884547,
+      "level": 31,
+      "capacity": 100
+    },
+    {
+      "tag": "TuT",
+      "alliance": "TheUnholyTriad",
+      "server": 105,
+      "members": 93,
+      "power": 6014260974,
+      "level": 27,
+      "capacity": 100
+    },
+    {
+      "tag": "DIE",
+      "alliance": "Drachenritter",
+      "server": 105,
+      "members": 100,
+      "power": 4972395098,
+      "level": 23,
+      "capacity": 100
+    },
+    {
+      "tag": "CCE",
+      "alliance": "Celestra",
+      "server": 105,
+      "members": 89,
+      "power": 4396393581,
+      "level": 25,
+      "capacity": 100
+    },
+    {
+      "tag": "BTs",
+      "alliance": "BangTan",
+      "server": 105,
+      "members": 56,
+      "power": 3844381948,
+      "level": 26,
+      "capacity": 100
+    },
+    {
+      "tag": "Lrs",
+      "alliance": "LesRôdeursSombres",
+      "server": 105,
+      "members": 59,
+      "power": 3340792744,
+      "level": 26,
+      "capacity": 100
+    },
+    {
+      "tag": "Beep",
+      "alliance": "Beepandboop",
+      "server": 105,
+      "members": 66,
+      "power": 3219133523,
+      "level": 20,
+      "capacity": 100
+    },
+    {
+      "tag": "LIG",
+      "alliance": "LIGHT",
+      "server": 105,
+      "members": 65,
+      "power": 3008342578,
+      "level": 20,
+      "capacity": 100
+    },
+    {
+      "tag": "PAXX",
+      "alliance": "PARADOXX",
+      "server": 105,
+      "members": 67,
+      "power": 2597042592,
+      "level": 17,
+      "capacity": 100
+    },
+    {
+      "tag": "BOD",
+      "alliance": "BubbleOrDie",
+      "server": 105,
+      "members": 45,
+      "power": 2413953689,
+      "level": 23,
+      "capacity": 100
+    },
+    {
+      "tag": "CFL",
+      "alliance": "CasualFreeLancers",
+      "server": 105,
+      "members": 53,
+      "power": 1638365100,
+      "level": 11,
+      "capacity": 100
+    },
+    {
+      "tag": "COB",
+      "alliance": "ConcilioBlanco",
+      "server": 105,
+      "members": 35,
+      "power": 1059540113,
+      "level": 8,
+      "capacity": 100
+    },
+    {
+      "tag": "Crm",
+      "alliance": "Cyprym",
+      "server": 105,
+      "members": 22,
+      "power": 727602679,
+      "level": 10,
+      "capacity": 100
+    },
+    {
+      "tag": "IHF",
+      "alliance": "StarrySky",
+      "server": 105,
+      "members": 98,
+      "power": 717567240,
+      "level": 12,
+      "capacity": 100
+    },
+    {
+      "tag": "AP0",
+      "alliance": "ActivePlayersOnly",
+      "server": 105,
+      "members": 57,
+      "power": 663103318,
+      "level": 9,
+      "capacity": 100
+    },
+    {
+      "tag": "XXXL",
+      "alliance": "ПоследнийРубеж",
+      "server": 106,
+      "members": 99,
+      "power": 8413234565,
+      "level": 31,
+      "capacity": 100
+    },
+    {
+      "tag": "DNGR",
+      "alliance": "СемьяDNGR",
+      "server": 106,
+      "members": 99,
+      "power": 7283058449,
+      "level": 28,
+      "capacity": 100
+    },
+    {
+      "tag": "LZRR",
+      "alliance": "LegionZRR",
+      "server": 106,
+      "members": 100,
+      "power": 7077788626,
+      "level": 27,
+      "capacity": 100
+    },
+    {
+      "tag": "RSSK",
+      "alliance": "RuAll",
+      "server": 106,
+      "members": 96,
+      "power": 6353664327,
+      "level": 26,
+      "capacity": 100
+    },
+    {
+      "tag": "NRM",
+      "alliance": "NuclearRageMachine",
+      "server": 106,
+      "members": 93,
+      "power": 6298857370,
+      "level": 27,
+      "capacity": 100
+    },
+    {
+      "tag": "PCB",
+      "alliance": "РАССВЕТ",
+      "server": 106,
+      "members": 95,
+      "power": 5603140633,
+      "level": 27,
+      "capacity": 100
+    },
+    {
+      "tag": "xxxl",
+      "alliance": "RevivaL",
+      "server": 106,
+      "members": 89,
+      "power": 5397652880,
+      "level": 25,
+      "capacity": 100
+    },
+    {
+      "tag": "KMV",
+      "alliance": "BezmetegieKmv",
+      "server": 106,
+      "members": 77,
+      "power": 4666604250,
+      "level": 26,
+      "capacity": 100
+    },
+    {
+      "tag": "YouR",
+      "alliance": "WinnerMIRa",
+      "server": 106,
+      "members": 95,
+      "power": 4542949397,
+      "level": 25,
+      "capacity": 100
+    },
+    {
+      "tag": "CUC",
+      "alliance": "LUCKY",
+      "server": 106,
+      "members": 100,
+      "power": 4476063068,
+      "level": 25,
+      "capacity": 100
+    },
+    {
+      "tag": "ARM1",
+      "alliance": "АРМАДА26",
+      "server": 106,
+      "members": 77,
+      "power": 3506899480,
+      "level": 20,
+      "capacity": 100
+    },
+    {
+      "tag": "Cos",
+      "alliance": "Cityofsin",
+      "server": 106,
+      "members": 88,
+      "power": 3436429814,
+      "level": 19,
+      "capacity": 100
+    },
+    {
+      "tag": "IVT",
+      "alliance": "IronWarriorsTrack",
+      "server": 106,
+      "members": 76,
+      "power": 3121861287,
+      "level": 25,
+      "capacity": 100
+    },
+    {
+      "tag": "HLLD",
+      "alliance": "HellDogs",
+      "server": 106,
+      "members": 56,
+      "power": 2962941500,
+      "level": 20,
+      "capacity": 100
+    }
+  ],
+  "capture": {
+    "phase": "post-conquest",
+    "completeFrom": 1000,
+    "lastRank": 745,
+    "lastPoints": 60,
+    "membershipCount": 29
+  },
+  "presentation": {
+    "snapshot": "12.12.2026 · Direkt nach der Eroberung",
+    "coverageNotice": "Mitgliederzahlen liegen für 15 Allianzen von S105 und 14 Allianzen von S106 vor. Die Bilder wurden laut Dateinamen am 12.12.2026 zwischen 17:39:19 und 17:41:08 aufgenommen. Die Ranglistenquote bezieht sich auf diesen späteren Mitgliederstand und misst keine tatsächliche Teilnahme. Frühere Mitgliederzahlen werden nicht übernommen.",
+    "sourceNotice": "745 fortlaufende Ränge aus einem 114,36 Sekunden langen Video direkt nach der Eroberung. Rang 745 hat 60 Punkte. Die Erfassung deckt die Mindestgrenze von 1.000 Punkten ab. Die gescrollte Rangliste ist eine Momentaufnahme und belegt weder einen zeitgleichen Gesamtendstand noch den Ausgang der Schlacht.",
+    "writtenNotice": "Die Textbeobachtungen verwenden mindestens 1.000 Punkte. Der Vergleich zur Vorwoche verwendet auf beiden Seiten mindestens 10.000 Punkte, da die ältere Aufnahme darunter unvollständig ist. Der Regler ändert die interaktiven Kennzahlen und die Spielerliste einschließlich CSV."
+  }
+}
