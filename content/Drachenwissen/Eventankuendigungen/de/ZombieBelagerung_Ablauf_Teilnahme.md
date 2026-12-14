@@ -18,7 +18,7 @@ Wer nicht teilnehmen möchte, lässt die Verteidigung leer. Dadurch ist nach der
 
 Wer Unterstützung bei der Verteidigung benötigt, meldet sich möglichst vor dem Start. So bleibt genug Zeit, die Hilfe innerhalb der Allianz abzustimmen. Anthlan und die R4 sind dafür die ersten Anlaufstellen.
 
-> **Vor dem Versenden:** `[UHRZEIT]`, `[STUFE]` und `[BASIS-LEVEL]` durch die Angaben für diesen Termin ersetzen. `[SERVERZEIT]` wird automatisch aus `[UHRZEIT]` berechnet: Winterzeit −3 Stunden, Sommerzeit −4 Stunden. Die vorhandene Grafik zeigt die Variante für **21:00 Uhr**.
+> **Vor dem Versenden:** `[UHRZEIT]`, `[STUFE]` und `[BASIS-LEVEL]` durch die Angaben für diesen Termin ersetzen. `[SERVERZEIT]` wird automatisch aus `[UHRZEIT]` berechnet: Winterzeit −3 Stunden, Sommerzeit −4 Stunden.
 
 ## Allianz-Mitteilung zum Kopieren
 
