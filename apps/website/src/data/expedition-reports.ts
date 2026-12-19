@@ -1,3 +1,5 @@
+import december19 from "./expedition-2026-12-19.json";
+import december19Text from "../../../../content/Drachenwissen/Analysen/de/2026_12_19_Expeditionswahnsinn.md?raw";
 import december12 from "./expedition-2026-12-12.json";
 import december12Text from "../../../../content/Drachenwissen/Analysen/de/2026_12_12_Expeditionswahnsinn.md?raw";
 import december from "./expedition-2026-12-05.json";
@@ -15,5 +17,6 @@ export const expeditionReports = [
   { date: "2026-10-24", label: "24.10.2026", opponentServer: 109, minimumPoints: 1000, data: latest, analysisText: latestText },
   { date: "2026-12-05", label: "05.12.2026", opponentServer: 110, minimumPoints: 10000, data: december, analysisText: decemberText },
   { date: "2026-12-12", label: "12.12.2026", opponentServer: 106, minimumPoints: 1000, data: december12, analysisText: december12Text },
+  { date: "2026-12-19", label: "19.12.2026", opponentServer: 108, minimumPoints: 1000, data: december19, analysisText: december19Text },
 ];
 export const latestExpeditionReport = expeditionReports.at(-1)!;

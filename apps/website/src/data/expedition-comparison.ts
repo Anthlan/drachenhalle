@@ -7,6 +7,7 @@ const metadata: Record<string,{phase:string; phaseLabel:string; membership:strin
  '2026-10-24':{phase:'post-conquest',phaseLabel:'Direkt nach der Eroberung',membership:'Mitgliederstand: 24.10.2026 · gegen 19:14 Uhr · 20 Allianzen',note:'688 Ränge aus dem Video direkt nach der Eroberung. Mitgliederzahlen stammen aus der späteren Aufnahme.'},
  '2026-12-05':{phase:'post-conquest',phaseLabel:'Direkt nach der Eroberung',membership:'Mitgliederstand: 05.12.2026 · gegen 17:33 Uhr · 13 Allianzen',note:'Video bis Rang 668 mit 6.930 Punkten. Vollständige Erfassung ab 10.000 Punkten; darunter nur Ausschnittswerte.'},
  '2026-12-12':{phase:'post-conquest',phaseLabel:'Direkt nach der Eroberung',membership:"Mitgliederstand: 12.12.2026 · 15 Allianzen S105 und 14 Allianzen S106",note:"745 fortlaufende Ränge bis 60 Punkte. Vollständige Erfassung ab 1.000 Punkten. Mitgliederzahlen stammen aus der späteren Aufnahme."},
+ '2026-12-19':{phase:'post-defense',phaseLabel:"Kurz nach erfolgreicher Verteidigung",membership:"Mitgliederstand: 19.12.2026 · je 20 Allianzen S105 und S108",note:"738 fortlaufende Ränge bis zehn Punkte. Vollständige Erfassung ab 1.000 Punkten. Verteidigungssieg von S105 in der Spielanzeige bestätigt; spätere Mitgliederaufnahme."},
 };
 export const comparisonSnapshots: ComparisonSnapshot[]=expeditionReports.flatMap(report=>{
  const make=(after=false):ComparisonSnapshot=>{
